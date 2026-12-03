@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+    <defs>
+      <linearGradient id="pGrad_other1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#171512" />
+        <stop offset="60%" stop-color="#29251E" />
+        <stop offset="100%" stop-color="#353027" />
+      </linearGradient>
+    </defs>
+    <rect width="640" height="360" fill="url(#pGrad_other1)"/>
+    <!-- Subtle Frame Lines -->
+    <rect x="15" y="15" width="610" height="330" rx="10" fill="none" stroke="#65664A" stroke-width="1" stroke-opacity="0.4"/>
+    
+    <!-- Cinematic Dark Gradient Overlay -->
+    <rect y="160" width="640" height="200" fill="black" opacity="0.6"/>
+
+    <!-- Creator Tag Pill -->
+    <rect x="30" y="30" width="160" height="30" rx="6" fill="#1F1C17" stroke="#C99532" stroke-width="1.5"/>
+    <text x="110" y="50" font-family="'Cairo', sans-serif" font-size="12" font-weight="700" fill="#F5F7FC" text-anchor="middle">مهند السيوف</text>
+
+    <!-- Reach / View Count Pill -->
+    <rect x="460" y="30" width="150" height="30" rx="6" fill="#29251E" stroke="#65664A" stroke-width="1"/>
+    <text x="535" y="50" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#C99532" text-anchor="middle">⚡ 1.8M Views</text>
+
+    <!-- Play Icon Center -->
+    <circle cx="320" cy="170" r="38" fill="#29251E" stroke="#C99532" stroke-width="2" opacity="0.9"/>
+    <polygon points="314,154 334,170 314,186" fill="#F5F7FC"/>
+
+    <!-- Title and Subtitle -->
+    <text x="320" y="275" font-family="'Cairo', sans-serif" font-size="18" font-weight="800" fill="#F5F7FC" text-anchor="middle">وثائقي الجرائم والغموض الأكثر تشويقاً</text>
+    <text x="320" y="305" font-family="'Cairo', 'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#AAB6CC" text-anchor="middle">مونتاج وسرد عالي الاحتفاظ | Premiere Pro &amp; After Effects</text>
+
+    <!-- Duration Badge -->
+    <rect x="540" y="315" width="65" height="22" rx="4" fill="#171512" stroke="#353027" stroke-width="1"/>
+    <text x="572" y="330" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#F5F7FC" text-anchor="middle">12:45</text>
+  </svg>

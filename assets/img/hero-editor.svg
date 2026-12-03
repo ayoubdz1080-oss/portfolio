@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <defs>
+    <linearGradient id="heroCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29251E" />
+      <stop offset="100%" stop-color="#1F1C17" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171512" />
+      <stop offset="100%" stop-color="#353027" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C99532" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C99532" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C99532" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Glow Frame -->
+  <rect x="20" y="20" width="560" height="460" rx="28" fill="url(#heroCardGrad)" stroke="#353027" stroke-width="2"/>
+  
+  <!-- Studio Desk Background -->
+  <ellipse cx="300" cy="420" rx="240" ry="40" fill="#171512" opacity="0.8"/>
+  
+  <!-- Dual Monitor Setup (Ultrawide) -->
+  <rect x="70" y="60" width="460" height="270" rx="16" fill="#171512" stroke="#65664A" stroke-width="3"/>
+  <rect x="80" y="70" width="440" height="250" rx="12" fill="url(#screenGrad)"/>
+  
+  <!-- Monitor Stand -->
+  <path d="M270 330 L330 330 L345 390 L255 390 Z" fill="#29251E" stroke="#353027" stroke-width="2"/>
+  <rect x="230" y="390" width="140" height="12" rx="6" fill="#353027"/>
+  
+  <!-- UI Inside Monitor: Video Editor Interface -->
+  <!-- Top Toolbar -->
+  <rect x="90" y="80" width="420" height="24" rx="4" fill="#29251E"/>
+  <circle cx="102" cy="92" r="4" fill="#E54D42"/>
+  <circle cx="116" cy="92" r="4" fill="#F39C12"/>
+  <circle cx="130" cy="92" r="4" fill="#2ECC71"/>
+  <text x="150" y="96" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="#AAB6CC">AYOUB_TIMELINE_MASTER_4K.prproj</text>
+  
+  <!-- Left Source Panel -->
+  <rect x="90" y="110" width="195" height="110" rx="6" fill="#1F1C17" stroke="#353027" stroke-width="1"/>
+  <!-- Preview Image inside Source -->
+  <rect x="95" y="115" width="185" height="100" rx="4" fill="#171512"/>
+  <polygon points="175,150 175,180 205,165" fill="#C99532" opacity="0.8"/>
+  <text x="105" y="132" font-family="'Cairo', sans-serif" font-size="9" fill="#AAB6CC">لقطة خام 4K LOG</text>
+
+  <!-- Right Program Monitor (Graded) -->
+  <rect x="295" y="110" width="215" height="110" rx="6" fill="#1F1C17" stroke="#65664A" stroke-width="1.5"/>
+  <rect x="300" y="115" width="205" height="100" rx="4" fill="#29251E"/>
+  <!-- Waveform / Scopes -->
+  <path d="M310 185 Q330 140 350 175 T390 150 T430 180 T470 145 T495 170" fill="none" stroke="#C99532" stroke-width="2"/>
+  <text x="310" y="132" font-family="'Cairo', sans-serif" font-size="9" font-weight="700" fill="#F5F7FC">المعاينة النهائية (LUT REC709)</text>
+  <rect x="445" y="122" width="50" height="16" rx="3" fill="#353027"/>
+  <text x="470" y="134" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" font-weight="700" fill="#F5F7FC" text-anchor="middle">4K 60FPS</text>
+
+  <!-- Bottom Timeline Tracks -->
+  <rect x="90" y="226" width="420" height="88" rx="6" fill="#1F1C17" stroke="#353027" stroke-width="1"/>
+  <!-- Timeline ruler -->
+  <line x1="90" y1="240" x2="510" y2="240" stroke="#353027" stroke-width="1"/>
+  <!-- Video Track 1 -->
+  <rect x="100" y="246" width="90" height="14" rx="3" fill="#65664A"/>
+  <rect x="195" y="246" width="130" height="14" rx="3" fill="#353027"/>
+  <rect x="330" y="246" width="80" height="14" rx="3" fill="#65664A"/>
+  <rect x="415" y="246" width="85" height="14" rx="3" fill="#C99532"/>
+  <!-- Video Track 2 (Overlay / VFX) -->
+  <rect x="140" y="264" width="70" height="12" rx="3" fill="#C99532" opacity="0.8"/>
+  <rect x="250" y="264" width="110" height="12" rx="3" fill="#C99532" opacity="0.8"/>
+  <rect x="390" y="264" width="60" height="12" rx="3" fill="#C99532" opacity="0.8"/>
+  <!-- Audio Track 1 & 2 (SFX & Foley) -->
+  <rect x="100" y="280" width="150" height="10" rx="2" fill="#353027" opacity="0.9"/>
+  <rect x="255" y="280" width="140" height="10" rx="2" fill="#65664A" opacity="0.9"/>
+  <rect x="400" y="280" width="100" height="10" rx="2" fill="#353027" opacity="0.9"/>
+  <rect x="100" y="294" width="400" height="10" rx="2" fill="#29251E"/>
+  <!-- Audio wave indicator -->
+  <path d="M105 299 L130 296 L160 302 L200 297 L240 301 L290 296 L350 302 L420 297 L490 300" fill="none" stroke="#C99532" stroke-width="1.5"/>
+
+  <!-- Playhead cursor line -->
+  <line x1="285" y1="226" x2="285" y2="314" stroke="#E54D42" stroke-width="2"/>
+  <polygon points="280,226 290,226 285,234" fill="#E54D42"/>
+
+  <!-- Keyboard / Editing Console -->
+  <rect x="180" y="415" width="240" height="30" rx="6" fill="#29251E" stroke="#65664A" stroke-width="1"/>
+  <!-- Jog wheel -->
+  <circle cx="215" cy="430" r="10" fill="#1F1C17" stroke="#C99532" stroke-width="2"/>
+  <circle cx="215" cy="430" r="4" fill="#C99532"/>
+  <!-- Colored edit keys -->
+  <rect x="240" y="420" width="22" height="20" rx="3" fill="#353027"/>
+  <rect x="268" y="420" width="22" height="20" rx="3" fill="#65664A"/>
+  <rect x="296" y="420" width="22" height="20" rx="3" fill="#353027"/>
+  <rect x="324" y="420" width="40" height="20" rx="3" fill="#C99532"/>
+  <rect x="370" y="420" width="40" height="20" rx="3" fill="#353027"/>
+
+  <!-- Studio Ambient Highlights -->
+  <rect x="0" y="240" width="600" height="60" fill="url(#beamGrad)" opacity="0.3"/>
+</svg>

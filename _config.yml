@@ -1,0 +1,11 @@
+# GitHub Pages Configuration
+theme: null
+include:
+  - ".nojekyll"
+exclude:
+  - "node_modules"
+  - "api"
+  - "test_*.js"
+  - "serve.js"
+  - "local-server.js"
+  - "reset-password.js"

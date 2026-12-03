@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="cinemaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171512" />
+      <stop offset="40%" stop-color="#1F1C17" />
+      <stop offset="80%" stop-color="#353027" />
+      <stop offset="100%" stop-color="#29251E" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#C99532" stop-opacity="0.8" />
+      <stop offset="40%" stop-color="#65664A" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#171512" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#cinemaGrad)"/>
+  <rect width="800" height="450" fill="url(#sunGlow)"/>
+  <!-- Sharp Graded Silhouettes -->
+  <polygon points="100,450 250,220 400,450" fill="#1F1C17"/>
+  <polygon points="300,450 480,180 650,450" fill="#171512"/>
+  <!-- Glowing Sun / Light Anamorphic Flare -->
+  <circle cx="580" cy="160" r="50" fill="#C99532" filter="drop-shadow(0 0 25px #C99532)"/>
+  <ellipse cx="580" cy="160" rx="200" ry="2" fill="#F5F7FC" opacity="0.8"/>
+  <!-- Character with Rim Light -->
+  <circle cx="280" cy="270" r="28" fill="#29251E" stroke="#C99532" stroke-width="2"/>
+  <path d="M240 450 L270 320 L310 320 L340 450 Z" fill="#1F1C17" stroke="#65664A" stroke-width="1"/>
+  <!-- Scope / Graded HUD -->
+  <text x="30" y="40" font-family="'Plus Jakarta Sans', monospace" font-size="14" fill="#C99532" font-weight="700">● 4K MASTER GRADE</text>
+  <text x="30" y="65" font-family="'Plus Jakarta Sans', monospace" font-size="12" fill="#AAB6CC">COLOR SPACE: REC.709 / ACEScc</text>
+  <text x="30" y="420" font-family="'Plus Jakarta Sans', monospace" font-size="13" fill="#F5F7FC">DAVINCI RESOLVE STUDIO | 32-BIT FLOAT</text>
+  <rect x="650" y="25" width="125" height="28" rx="4" fill="#353027" stroke="#C99532" stroke-width="1.5"/>
+  <text x="712" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#F5F7FC" text-anchor="middle">CINEMATIC 4K</text>
+</svg>

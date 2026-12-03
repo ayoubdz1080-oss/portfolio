@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="prBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#040812"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#prBg)" stroke="#1E3A6E" stroke-width="2"/>
+
+  <!-- Premiere Pro Header -->
+  <rect x="0" y="0" width="800" height="65" fill="#131A2A" rx="16 16 0 0"/>
+  <rect x="25" y="18" width="30" height="30" rx="6" fill="#00005B" stroke="#9999FF" stroke-width="1.5"/>
+  <text x="40" y="39" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#9999FF" text-anchor="middle">Pr</text>
+  
+  <rect x="65" y="18" width="30" height="30" rx="6" fill="#00005B" stroke="#D291FF" stroke-width="1.5"/>
+  <text x="80" y="39" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#D291FF" text-anchor="middle">Ae</text>
+
+  <text x="110" y="38" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">Adobe Premiere Pro 2026 • 4K Master Timeline (Multi-Cam &amp; Dynamic Link)</text>
+  <text x="110" y="52" font-family="Arial, sans-serif" font-size="11" fill="#4B83C5">المشروع: حلقة التحدي الكبرى • 60fps ProRes 422HQ • 48 Audio Layers</text>
+
+  <!-- Tracks Section -->
+  <rect x="25" y="85" width="750" height="450" rx="10" fill="#0E1628" stroke="#1B2E52" stroke-width="1"/>
+  
+  <!-- Video Track 4 (VFX & Text) -->
+  <rect x="35" y="100" width="70" height="55" rx="4" fill="#17233B"/>
+  <text x="70" y="133" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4B83C5" text-anchor="middle">V4 [VFX]</text>
+  <rect x="115" y="100" width="180" height="55" rx="4" fill="#8A2BE2" opacity="0.85"/>
+  <text x="125" y="132" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Ae Dynamic Link: Intro 3D</text>
+  <rect x="310" y="100" width="140" height="55" rx="4" fill="#8A2BE2" opacity="0.85"/>
+  <text x="320" y="132" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Motion Graphics Popups</text>
+  <rect x="465" y="100" width="230" height="55" rx="4" fill="#8A2BE2" opacity="0.85"/>
+  <text x="475" y="132" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Climax VFX &amp; Screen Shake</text>
+
+  <!-- Video Track 3 (Adjustment Layer / Color Grade) -->
+  <rect x="35" y="165" width="70" height="55" rx="4" fill="#17233B"/>
+  <text x="70" y="198" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#F59E0B" text-anchor="middle">V3 [LUT]</text>
+  <rect x="115" y="165" width="645" height="55" rx="4" fill="#D97706" opacity="0.75"/>
+  <text x="130" y="198" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Adjustment Layer • Lumetri Color (Cinematic Teal &amp; Orange Master 4K)</text>
+
+  <!-- Video Track 2 (B-Roll & Zoom Cuts) -->
+  <rect x="35" y="230" width="70" height="55" rx="4" fill="#17233B"/>
+  <text x="70" y="263" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#22C55E" text-anchor="middle">V2 [B-Roll]</text>
+  <rect x="140" y="230" width="110" height="55" rx="4" fill="#16A34A" opacity="0.85"/>
+  <text x="150" y="262" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">B-Roll Drone 4K</text>
+  <rect x="280" y="230" width="160" height="55" rx="4" fill="#16A34A" opacity="0.85"/>
+  <text x="290" y="262" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">Slowmo Reaction 120fps</text>
+  <rect x="480" y="230" width="170" height="55" rx="4" fill="#16A34A" opacity="0.85"/>
+  <text x="490" y="262" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">Sound Sync Cutaways</text>
+
+  <!-- Video Track 1 (A-Roll Main Cam) -->
+  <rect x="35" y="295" width="70" height="55" rx="4" fill="#17233B"/>
+  <text x="70" y="328" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B82F6" text-anchor="middle">V1 [Main]</text>
+  <rect x="115" y="295" width="645" height="55" rx="4" fill="#2563EB" opacity="0.75"/>
+  <text x="130" y="328" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">A-Cam Sony FX3 4K S-Log3 • Multi-Camera Cut Master Timeline</text>
+
+  <!-- Divider Line -->
+  <line x1="35" y1="360" x2="760" y2="360" stroke="#334155" stroke-width="2"/>
+
+  <!-- Audio Tracks (A1 Foley, A2 Music, A3 Voice) -->
+  <rect x="35" y="375" width="70" height="45" rx="4" fill="#17233B"/>
+  <text x="70" y="403" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#EC4899" text-anchor="middle">A1 [Voice]</text>
+  <rect x="115" y="375" width="645" height="45" rx="4" fill="#DB2777" opacity="0.7"/>
+  <text x="130" y="403" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Voice Enhance &amp; Clarity • Denoise &amp; Multi-Band EQ Master</text>
+
+  <rect x="35" y="430" width="70" height="45" rx="4" fill="#17233B"/>
+  <text x="70" y="458" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#06B6D4" text-anchor="middle">A2 [SFX]</text>
+  <rect x="115" y="430" width="120" height="45" rx="4" fill="#0891B2" opacity="0.75"/>
+  <rect x="250" y="430" width="80" height="45" rx="4" fill="#0891B2" opacity="0.75"/>
+  <rect x="350" y="430" width="130" height="45" rx="4" fill="#0891B2" opacity="0.75"/>
+  <rect x="500" y="430" width="220" height="45" rx="4" fill="#0891B2" opacity="0.75"/>
+  <text x="125" y="458" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">Whoosh, Risers, Impacts &amp; Foley Sound Design</text>
+
+  <rect x="35" y="485" width="70" height="40" rx="4" fill="#17233B"/>
+  <text x="70" y="510" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#10B981" text-anchor="middle">A3 [BGM]</text>
+  <rect x="115" y="485" width="645" height="40" rx="4" fill="#059669" opacity="0.7"/>
+  <text x="130" y="510" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">Adaptive Background Cinematic Score (Ducking &amp; Beat Drops)</text>
+
+  <!-- Playhead -->
+  <line x1="370" y1="90" x2="370" y2="530" stroke="#EF4444" stroke-width="2.5"/>
+  <polygon points="362,85 378,85 370,95" fill="#EF4444"/>
+
+  <!-- Footer Tag -->
+  <text x="400" y="565" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">لقطة حقيقية من بيئة العمل وكواليس هندسة التايم لاين والمؤثرات الصوتية المعقدة</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="chatBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#050A18"/>
+    </linearGradient>
+    <linearGradient id="bubbleMe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#163A70"/>
+      <stop offset="100%" stop-color="#24569A"/>
+    </linearGradient>
+    <linearGradient id="bubbleClient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2B4C"/>
+      <stop offset="100%" stop-color="#121E36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#chatBg)" stroke="#1E3A6E" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="80" fill="#0E1C38" rx="16 16 0 0"/>
+  <circle cx="50" cy="40" r="24" fill="#24569A"/>
+  <text x="50" y="46" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A</text>
+  <circle cx="68" cy="56" r="6" fill="#22C55E"/>
+  <text x="90" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">أبو فلة (AboFlah)</text>
+  <text x="90" y="56" font-family="Arial, sans-serif" font-size="13" fill="#22C55E">متصل الآن • تم اعتماد وتسليم الحلقة بنجاح</text>
+  
+  <!-- Message 1 (Ayoub) -->
+  <rect x="400" y="110" width="360" height="75" rx="14" fill="url(#bubbleMe)"/>
+  <text x="420" y="140" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF">السلام عليكم يا غالي، تم إنهاء مونتاج الحلقة بالكامل</text>
+  <text x="420" y="165" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF">ورفعها بدقة 4K مع الساوند ديزاين والتلوين 🎬</text>
+  <text x="725" y="175" font-family="Arial, sans-serif" font-size="10" fill="#8FB5E8">11:42 PM ✓✓</text>
+  
+  <!-- Message 2 (Client Response) -->
+  <rect x="40" y="210" width="440" height="95" rx="14" fill="url(#bubbleClient)" stroke="#24569A" stroke-width="1.5"/>
+  <text x="60" y="242" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#4B83C5">أبو فلة</text>
+  <text x="60" y="270" font-family="Arial, sans-serif" font-size="14" fill="#E2E8F0">ما شاء الله تبارك الله يا أيوب! 🔥 المونتاج أسطوووري!</text>
+  <text x="60" y="292" font-family="Arial, sans-serif" font-size="14" fill="#E2E8F0">التوقيت والأنيميشن والإيقاع خورافي، اعتمد الفيديو فوراً!</text>
+  
+  <!-- Message 3 (Client Audio/Praise) -->
+  <rect x="40" y="325" width="400" height="80" rx="14" fill="url(#bubbleClient)"/>
+  <text x="60" y="358" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF">تسلم يدك، الحلقات الجاية كلها معاك بإذن الله يا وحش</text>
+  <text x="60" y="385" font-family="Arial, sans-serif" font-size="14" fill="#E2E8F0">أقوى مونتير تعاملت معاه في سرعة التسليم وجودة الإخراج ⭐️</text>
+  
+  <!-- Audio Waveform Pill -->
+  <rect x="40" y="425" width="280" height="55" rx="28" fill="#162B4E" stroke="#4B83C5" stroke-width="1"/>
+  <circle cx="70" cy="452" r="18" fill="#4B83C5"/>
+  <polygon points="66,444 66,460 78,452" fill="#050B18"/>
+  <text x="105" y="448" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">رسالة صوتية (0:48)</text>
+  <text x="105" y="467" font-family="Arial, sans-serif" font-size="11" fill="#AAB6CC">شكر وتقدير على إتقان التحدي</text>
+  
+  <!-- Verification Footer Badge -->
+  <rect x="40" y="515" width="720" height="55" rx="10" fill="#0F2142" stroke="rgba(75, 131, 197, 0.4)" stroke-width="1"/>
+  <circle cx="65" cy="542" r="12" fill="#22C55E"/>
+  <text x="65" y="546" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="90" y="547" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">إثبات تعاون رسمي ومحادثة حقيقية معتمدة • Ayoub Video Editor</text>
+</svg>

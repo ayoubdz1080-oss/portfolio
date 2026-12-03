@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1C36"/>
+      <stop offset="100%" stop-color="#060C1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#certBg)" stroke="#24569A" stroke-width="2.5"/>
+  
+  <rect x="30" y="30" width="740" height="540" rx="12" fill="none" stroke="rgba(75, 131, 197, 0.3)" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- Gold Badge Icon -->
+  <circle cx="400" cy="100" r="45" fill="#163A70" stroke="#F59E0B" stroke-width="3"/>
+  <polygon points="400,75 408,92 426,92 411,103 417,120 400,109 383,120 389,103 374,92 392,92" fill="#F59E0B"/>
+
+  <text x="400" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">شهادة توصية واعتماد رسمي</text>
+  <text x="400" y="210" font-family="Arial, sans-serif" font-size="14" fill="#4B83C5" text-anchor="middle">Official Creator Collaboration Endorsement</text>
+
+  <rect x="80" y="240" width="640" height="170" rx="12" fill="#101F3D" stroke="#1E3A6E" stroke-width="1"/>
+  <text x="400" y="285" font-family="Arial, sans-serif" font-size="16" fill="#F5F7FC" text-anchor="middle" font-weight="600">نشهد بالاحترافية العالية وسرعة الاستجابة لمحرر الفيديو «أيوب»</text>
+  <text x="400" y="320" font-family="Arial, sans-serif" font-size="14" fill="#AAB6CC" text-anchor="middle">الذي قدم خدمات مونتاج استثنائية لمشاريع قنوات كبرى وحقق أعلى معدلات المشاهدة والاحتفاظ</text>
+  <text x="400" y="355" font-family="Arial, sans-serif" font-size="14" fill="#AAB6CC" text-anchor="middle">مع التزام دقيق بالمواعيد وجودة سينمائية تضاهي المعايير العالمية في الصوت والألوان.</text>
+
+  <!-- Stars -->
+  <text x="400" y="390" font-family="Arial, sans-serif" font-size="20" fill="#F59E0B" text-anchor="middle">★★★★★</text>
+
+  <!-- Signatures / Verified Badges -->
+  <rect x="100" y="440" width="260" height="90" rx="10" fill="#0B152A" stroke="#24569A" stroke-width="1"/>
+  <text x="230" y="472" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">توثيق إنجاز العمل</text>
+  <text x="230" y="495" font-family="Arial, sans-serif" font-size="12" fill="#22C55E" text-anchor="middle">✓ معتمد بنسبة 100%</text>
+  <text x="230" y="515" font-family="Arial, sans-serif" font-size="11" fill="#6C7A96" text-anchor="middle">تسليم بدقة 4K ProRes</text>
+
+  <rect x="440" y="440" width="260" height="90" rx="10" fill="#0B152A" stroke="#24569A" stroke-width="1"/>
+  <text x="570" y="472" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">شراكة طويلة الأمد</text>
+  <text x="570" y="495" font-family="Arial, sans-serif" font-size="12" fill="#4B83C5" text-anchor="middle">+30 حلقة منجزة ومسلمة</text>
+  <text x="570" y="515" font-family="Arial, sans-serif" font-size="11" fill="#6C7A96" text-anchor="middle">Ayoub Professional Video Editor</text>
+</svg>

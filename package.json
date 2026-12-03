@@ -1,0 +1,23 @@
+{
+  "name": "ayoub-video-editor-portfolio",
+  "version": "2.5.0",
+  "description": "Ayoub - Professional Cinematic Video Editor Portfolio & CMS Studio",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "portfolio",
+    "video-editor",
+    "ayoub",
+    "cinematic",
+    "cms",
+    "premiere-pro",
+    "after-effects"
+  ],
+  "author": "Ayoub",
+  "license": "ISC"
+}

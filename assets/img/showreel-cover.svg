@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="srBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171512" />
+      <stop offset="50%" stop-color="#29251E" />
+      <stop offset="100%" stop-color="#1F1C17" />
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#65664A" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#171512" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#srBg)"/>
+  <rect width="800" height="450" fill="url(#centerGlow)"/>
+  <!-- Grid Lines -->
+  <line x1="0" y1="225" x2="800" y2="225" stroke="#353027" stroke-width="1" stroke-dasharray="8 8"/>
+  <line x1="400" y1="0" x2="400" y2="450" stroke="#353027" stroke-width="1" stroke-dasharray="8 8"/>
+  
+  <!-- Sound Wave Graphics -->
+  <g transform="translate(150, 225)" opacity="0.3">
+    <rect x="-80" y="-30" width="6" height="60" rx="3" fill="#C99532"/>
+    <rect x="-65" y="-55" width="6" height="110" rx="3" fill="#C99532"/>
+    <rect x="-50" y="-80" width="6" height="160" rx="3" fill="#C99532"/>
+    <rect x="-35" y="-45" width="6" height="90" rx="3" fill="#C99532"/>
+    <rect x="-20" y="-65" width="6" height="130" rx="3" fill="#C99532"/>
+    <rect x="520" y="-30" width="6" height="60" rx="3" fill="#C99532"/>
+    <rect x="535" y="-65" width="6" height="130" rx="3" fill="#C99532"/>
+    <rect x="550" y="-80" width="6" height="160" rx="3" fill="#C99532"/>
+    <rect x="565" y="-55" width="6" height="110" rx="3" fill="#C99532"/>
+    <rect x="580" y="-30" width="6" height="60" rx="3" fill="#C99532"/>
+  </g>
+
+  <!-- Big Central Play Ring Symbol -->
+  <circle cx="400" cy="210" r="54" fill="#29251E" stroke="#C99532" stroke-width="3"/>
+  <polygon points="392,192 418,210 392,228" fill="#F5F7FC"/>
+  
+  <!-- Typography -->
+  <text x="400" y="300" font-family="'Cairo', 'Unbounded', sans-serif" font-size="24" font-weight="800" fill="#F5F7FC" text-anchor="middle" letter-spacing="1">العرض السينمائي الرسمي | OFFICIAL SHOWREEL</text>
+  <text x="400" y="330" font-family="'Cairo', 'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="600" fill="#AAB6CC" text-anchor="middle">أقوى مشاريع المونتاج والتلوين السينمائي 2026</text>
+  
+  <!-- Badges -->
+  <rect x="40" y="35" width="150" height="32" rx="6" fill="#29251E" stroke="#65664A" stroke-width="1.5"/>
+  <text x="115" y="56" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#C99532" text-anchor="middle">4K ULTRA HD • 60FPS</text>
+  <rect x="620" y="35" width="140" height="32" rx="6" fill="#29251E" stroke="#65664A" stroke-width="1.5"/>
+  <text x="690" y="56" font-family="'Cairo', sans-serif" font-size="12" font-weight="700" fill="#F5F7FC" text-anchor="middle">5+ سنوات خبرة</text>
+</svg>
