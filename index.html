@@ -27,16 +27,16 @@
   <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
   <link rel="alternate icon" href="favicon.ico">
 
-  <!-- Google Fonts Preconnect & Fonts (Alexandria, Cormorant Garamond, Montserrat) -->
+  <!-- Google Fonts Preconnect & Fonts (Alexandria, Outfit, Plus Jakarta Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 
   <!-- Remix Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=9.0">
+  <link rel="stylesheet" href="assets/css/style.css?v=15.0">
 
   <!-- JSON-LD Structured Data for SEO -->
   <script type="application/ld+json">
@@ -179,7 +179,7 @@
           </a>
           <div class="hero__experience-pill">
             <i class="ri-verified-badge-fill" style="color: var(--highlight-blue);"></i>
-            <span><strong>+5</strong> سنوات خبرة موثقة</span>
+            <span data-i18n="hero_exp_pill"><strong>+5</strong> سنوات خبرة موثقة</span>
           </div>
         </div>
       </div>
@@ -412,6 +412,10 @@
           <i class="ri-global-line" style="color: #34d399;"></i> <span data-i18n="filter_foreign">المقاطع الأجنبية</span>
           <span class="tab-counter" id="counter-foreign">9</span>
         </button>
+        <button type="button" class="filter-btn" data-filter="blender" onclick="filterProjects('blender', this)" role="tab" aria-selected="false">
+          <i class="ri-box-3-line" style="color: #fb923c;"></i> <span data-i18n="filter_blender">بلندر ثلاثي الأبعاد</span>
+          <span class="tab-counter" id="counter-blender">0</span>
+        </button>
       </div>
 
       <!-- Projects Grid -->
@@ -632,7 +636,7 @@
             </div>
 
             <div class="contact-location-box" style="display: flex; align-items: center; justify-content: space-between; font-size: 0.88rem; color: var(--text-secondary); padding: 0.25rem 0.5rem; flex-wrap: wrap; gap: 0.5rem;">
-              <span><i class="ri-map-pin-line" style="color: var(--highlight-blue);"></i> الموقع الجغرافي:</span>
+              <span><i class="ri-map-pin-line" style="color: var(--highlight-blue);"></i> <span data-i18n="contact_location_label">الموقع الجغرافي:</span></span>
               <strong style="color: var(--text-main);" data-i18n="form_location">الجزائر 🇩🇿</strong>
             </div>
           </div>
@@ -666,6 +670,7 @@
                 <option value="فيديو ألعاب (Gaming)" data-i18n="form_type_gaming">فيديو ألعاب (Gaming)</option>
                 <option value="سرد قصصي ووثائقي" data-i18n="form_type_storytelling">سرد قصصي ووثائقي (Storytelling)</option>
                 <option value="مقاطع أجنبية (Foreign Videos)" data-i18n="form_type_foreign">مقاطع أجنبية (Foreign Videos)</option>
+                <option value="بلندر ثلاثي الأبعاد (Blender 3D)" data-i18n="form_type_blender">بلندر ثلاثي الأبعاد (Blender 3D)</option>
                 <option value="فيديو يوتيوب احترافي" data-i18n="form_type_youtube">فيديو يوتيوب احترافي</option>
                 <option value="محتوى تعليمي وعلمي" data-i18n="form_type_educational">محتوى تعليمي وعلمي</option>
                 <option value="مقاطع قصيرة شورتس وريلز" data-i18n="form_type_shorts">مقاطع قصيرة (Shorts / Reels)</option>
@@ -746,7 +751,7 @@
             </li>
             <li>
               <span class="footer__link">
-                <i class="ri-map-pin-line" style="color: var(--highlight-blue);"></i> الجزائر (Algeria)
+                <i class="ri-map-pin-line" style="color: var(--highlight-blue);"></i> <span data-i18n="footer_location_text">الجزائر (Algeria)</span>
               </span>
             </li>
           </ul>
@@ -808,10 +813,10 @@
         </div>
         <div class="video-modal__footer-actions">
           <button type="button" class="btn-modal-action" id="video-modal-retry-btn" onclick="retryVideoPlayer()" title="إعادة محاولة التحميل">
-            <i class="ri-refresh-line"></i> <span>إعادة المحاولة</span>
+            <i class="ri-refresh-line"></i> <span data-i18n="modal_retry">إعادة المحاولة</span>
           </button>
           <a id="video-modal-direct-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-modal-action btn-modal-action--yt" title="مشاهدة على يوتيوب مباشرة">
-            <i class="ri-youtube-fill"></i> <span>تشغيل على YouTube</span>
+            <i class="ri-youtube-fill"></i> <span data-i18n="modal_watch_yt">تشغيل على YouTube</span>
             <i class="ri-arrow-left-line"></i>
           </a>
         </div>
@@ -831,7 +836,7 @@
 
       <div class="review-modal__header" style="text-align: center; margin-bottom: 1.5rem;">
         <div style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0.85rem; border-radius: 20px; background: rgba(201, 149, 50, 0.12); border: 1px solid rgba(201, 149, 50, 0.3); font-size: 0.78rem; font-weight: 700; color: #E5B352; margin-bottom: 0.65rem;">
-          <i class="ri-star-smile-fill"></i> <span>شاركنا تجربتك الحقيقية</span>
+          <i class="ri-star-smile-fill"></i> <span data-i18n="review_badge_pill">شاركنا تجربتك الحقيقية</span>
         </div>
         <h3 id="rev-modal-title" style="font-size: 1.35rem; font-weight: 800; color: #F0E8D9; margin-bottom: 0.4rem;" data-i18n="reviews_modal_title">أضف تقييمك ورأيك</h3>
         <p style="font-size: 0.88rem; color: #8A8275; max-width: 420px; margin: 0 auto; line-height: 1.5;" data-i18n="reviews_modal_desc">
@@ -847,43 +852,43 @@
 
         <!-- Star Rating Picker (1-5) -->
         <div class="form-group" style="text-align: center; margin-bottom: 1.35rem; padding: 0.75rem 1rem; border-radius: 12px; background: rgba(0,0,0,0.25); border: 1px solid rgba(201, 149, 50, 0.15);">
-          <label class="form-label" style="display: block; margin-bottom: 0.4rem; font-size: 0.88rem; color: #D6CEBE;">تقييمك لتجربة العمل (بالنجوم)</label>
+          <label class="form-label" style="display: block; margin-bottom: 0.4rem; font-size: 0.88rem; color: #D6CEBE;" data-i18n="review_rating_label">تقييمك لتجربة العمل (بالنجوم)</label>
           <div class="star-rating-select" id="star-rating-select" style="display: flex; justify-content: center; gap: 0.4rem; font-size: 1.8rem;">
-            <button type="button" class="star-btn active" data-rating="1" onclick="selectReviewRating(1)" title="1 نجمة"><i class="ri-star-fill"></i></button>
-            <button type="button" class="star-btn active" data-rating="2" onclick="selectReviewRating(2)" title="2 نجمتان"><i class="ri-star-fill"></i></button>
-            <button type="button" class="star-btn active" data-rating="3" onclick="selectReviewRating(3)" title="3 نجوم"><i class="ri-star-fill"></i></button>
-            <button type="button" class="star-btn active" data-rating="4" onclick="selectReviewRating(4)" title="4 نجوم"><i class="ri-star-fill"></i></button>
-            <button type="button" class="star-btn active" data-rating="5" onclick="selectReviewRating(5)" title="5 نجوم"><i class="ri-star-fill"></i></button>
+            <button type="button" class="star-btn active" data-rating="1" onclick="selectReviewRating(1)" title="1 Star"><i class="ri-star-fill"></i></button>
+            <button type="button" class="star-btn active" data-rating="2" onclick="selectReviewRating(2)" title="2 Stars"><i class="ri-star-fill"></i></button>
+            <button type="button" class="star-btn active" data-rating="3" onclick="selectReviewRating(3)" title="3 Stars"><i class="ri-star-fill"></i></button>
+            <button type="button" class="star-btn active" data-rating="4" onclick="selectReviewRating(4)" title="4 Stars"><i class="ri-star-fill"></i></button>
+            <button type="button" class="star-btn active" data-rating="5" onclick="selectReviewRating(5)" title="5 Stars"><i class="ri-star-fill"></i></button>
           </div>
           <input type="hidden" id="rev-input-rating" value="5">
-          <div id="star-rating-label" style="font-size: 0.82rem; font-weight: 700; color: #E5B352; margin-top: 0.35rem;">
+          <div id="star-rating-label" style="font-size: 0.82rem; font-weight: 700; color: #E5B352; margin-top: 0.35rem;" data-i18n="review_rating_default">
             5 من 5 - عمل ممتاز واحترافي جداً ⭐
           </div>
         </div>
 
         <!-- Client Name -->
         <div class="form-group" style="margin-bottom: 1.1rem;">
-          <label for="rev-input-name" class="form-label">
+          <label for="rev-input-name" class="form-label" data-i18n="review_name_label">
             الاسم أو اسم القناة <span style="color:#e54d42;">*</span>
           </label>
-          <input type="text" id="rev-input-name" class="form-input" placeholder="مثال: يوتيوبر / صانع محتوى / أحمد" required minlength="2" maxlength="60">
+          <input type="text" id="rev-input-name" class="form-input" data-i18n-ph="review_name_ph" placeholder="مثال: يوتيوبر / صانع محتوى / أحمد" required minlength="2" maxlength="60">
         </div>
 
         <!-- Client Role / Channel Info -->
         <div class="form-group" style="margin-bottom: 1.1rem;">
-          <label for="rev-input-role" class="form-label">
+          <label for="rev-input-role" class="form-label" data-i18n="review_role_label">
             الصفة أو اسم القناة (اختياري)
           </label>
-          <input type="text" id="rev-input-role" class="form-input" placeholder="مثال: قناة ألعاب (500K مشترك) أو رائد أعمال" maxlength="60">
+          <input type="text" id="rev-input-role" class="form-input" data-i18n-ph="review_role_ph" placeholder="مثال: قناة ألعاب (500K مشترك) أو رائد أعمال" maxlength="60">
         </div>
 
         <!-- Client Avatar (Optional) -->
         <div class="form-group" style="margin-bottom: 1.1rem;">
-          <label class="form-label">صورة شخصية أو شعار (اختياري)</label>
+          <label class="form-label" data-i18n="review_avatar_label">صورة شخصية أو شعار (اختياري)</label>
           <div style="display: flex; gap: 0.85rem; align-items: center;">
             <div id="rev-avatar-preview-wrap" style="width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid var(--highlight-blue); display: flex; align-items: center; justify-content: center; background: #12110F; overflow: hidden; flex-shrink: 0;">
               <i class="ri-user-smile-line" id="rev-avatar-placeholder-icon" style="font-size: 1.4rem; color: var(--highlight-blue);"></i>
-              <img id="rev-avatar-preview-img" src="" alt="معاينة" style="display: none; width: 100%; height: 100%; object-fit: cover;">
+              <img id="rev-avatar-preview-img" src="" alt="Preview" style="display: none; width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div style="flex: 1;">
               <input type="file" id="rev-input-avatar-file" accept="image/*" class="form-input" style="font-size: 0.8rem; padding: 0.45rem;" onchange="handleReviewAvatarUpload(event)">
@@ -894,28 +899,28 @@
 
         <!-- Review Comment / Feedback -->
         <div class="form-group" style="margin-bottom: 1.25rem;">
-          <label for="rev-input-quote" class="form-label">
+          <label for="rev-input-quote" class="form-label" data-i18n="review_quote_label">
             رأيك في تجربة العمل والمونتاج <span style="color:#e54d42;">*</span>
           </label>
-          <textarea id="rev-input-quote" class="form-textarea" placeholder="شاركنا رأيك بصراحة: حول مستوى المونتاج، سرعة التسليم، دقة المؤثرات والالتزام..." required minlength="5" rows="4"></textarea>
+          <textarea id="rev-input-quote" class="form-textarea" data-i18n-ph="review_quote_ph" placeholder="شاركنا رأيك بصراحة: حول مستوى المونتاج، سرعة التسليم، دقة المؤثرات والالتزام..." required minlength="5" rows="4"></textarea>
         </div>
 
         <div style="font-size: 0.76rem; color: #8A8275; margin-bottom: 1.2rem; line-height: 1.5; display: flex; align-items: center; gap: 0.4rem;">
           <i class="ri-shield-check-line" style="color: var(--highlight-blue); font-size: 0.95rem;"></i>
-          <span>حماية من السبام: التقييمات تخضع لموافقة الإدارة قبل نشرها.</span>
+          <span data-i18n="review_spam_note">حماية من السبام: التقييمات تخضع لموافقة الإدارة قبل نشرها.</span>
         </div>
 
         <button type="submit" id="rev-submit-btn" class="btn btn-primary" style="width: 100%; font-size: 1rem; font-weight: 700; padding: 0.85rem 1.5rem;">
-          <i class="ri-send-plane-2-fill"></i> إرسال التقييم
+          <i class="ri-send-plane-2-fill"></i> <span data-i18n="review_submit_btn">إرسال التقييم</span>
         </button>
       </form>
     </div>
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/config.js?v=10.0"></script>
-  <script src="assets/js/projects.js?v=10.0"></script>
-  <script src="assets/js/data.js?v=10.0"></script>
-  <script src="assets/js/main.js?v=10.0"></script>
+  <script src="assets/js/config.js?v=12.0"></script>
+  <script src="assets/js/projects.js?v=12.0"></script>
+  <script src="assets/js/data.js?v=12.0"></script>
+  <script src="assets/js/main.js?v=15.0"></script></script>
 </body>
 </html>

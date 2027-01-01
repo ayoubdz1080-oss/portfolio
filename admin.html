@@ -568,6 +568,7 @@
     .badge-storytelling { background: rgba(59, 130, 246, 0.15); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.3); }
     .badge-gaming { background: rgba(168, 85, 247, 0.15); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.3); }
     .badge-foreign { background: rgba(16, 185, 129, 0.15); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-blender { background: rgba(251, 146, 60, 0.15); color: #fdba74; border: 1px solid rgba(251, 146, 60, 0.3); }
 
     .action-btns-wrap {
       display: flex;
@@ -1061,6 +1062,14 @@
                 <div class="stat-card-label">المقاطع الأجنبية</div>
               </div>
             </div>
+
+            <div class="stat-card">
+              <div class="stat-card-icon" style="color: #fb923c;"><i class="ri-box-3-line"></i></div>
+              <div>
+                <div class="stat-card-num" id="stat-blender">0</div>
+                <div class="stat-card-label">بلندر ثلاثي الأبعاد</div>
+              </div>
+            </div>
             <div class="stat-card" onclick="switchTab('metrics', document.querySelector('.nav-item[onclick*=\'metrics\']'))" style="cursor: pointer;">
               <div class="stat-card-icon" style="color: var(--highlight-blue);"><i class="ri-bar-chart-box-line"></i></div>
               <div>
@@ -1418,6 +1427,7 @@
                 <option value="storytelling">السرد القصصي (Storytelling)</option>
                 <option value="gaming">الألعاب (Gaming)</option>
                 <option value="foreign">المقاطع الأجنبية (Foreign Videos)</option>
+                <option value="blender">بلندر ثلاثي الأبعاد (Blender 3D)</option>
               </select>
             </div>
           </div>
@@ -1838,6 +1848,7 @@
               <option value="storytelling">السرد القصصي (Storytelling)</option>
               <option value="gaming">الألعاب (Gaming)</option>
               <option value="foreign">المقاطع الأجنبية (Foreign Videos)</option>
+              <option value="blender">بلندر ثلاثي الأبعاد (Blender 3D)</option>
             </select>
           </div>
         </div>
@@ -2287,7 +2298,7 @@
   </div>
 
   <!-- Core Static Data Engine (Ensures 100% offline and standalone CMS functionality) -->
-  <script src="assets/js/config.js?v=10.0"></script>
+  <script src="assets/js/config.js?v=11.0"></script>
 
   <!-- ====================================================================
        CMS CLIENT ENGINE SCRIPT
@@ -2984,6 +2995,8 @@
       document.getElementById('stat-gaming').textContent = projects.filter(p => p.category === 'gaming').length;
       const elStatForeign = document.getElementById('stat-foreign');
       if (elStatForeign) elStatForeign.textContent = projects.filter(p => p.category === 'foreign').length;
+      const elStatBlender = document.getElementById('stat-blender');
+      if (elStatBlender) elStatBlender.textContent = projects.filter(p => p.category === 'blender').length;
       document.getElementById('sidebar-projects-count').textContent = projects.length;
 
       const creators = appData.creators || [];
@@ -4667,7 +4680,7 @@
         const timeBadge = item.startTime && item.startTime > 0 ? `${item.startTime}s` : '-';
         const featuredBadge = item.isFeatured ? '<span style="color: #f59e0b; font-size: 1.1rem;" title="مميز">★</span>' : '<span style="color: var(--text-muted);">-</span>';
         const catClass = 'badge-' + (item.category || 'challenges');
-        const catName = item.category === 'challenges' ? 'تحديات' : (item.category === 'storytelling' ? 'سرد قصصي' : (item.category === 'gaming' ? 'ألعاب' : (item.category === 'foreign' ? 'مقاطع أجنبية' : item.category)));
+        const catName = item.category === 'challenges' ? 'تحديات' : (item.category === 'storytelling' ? 'سرد قصصي' : (item.category === 'gaming' ? 'ألعاب' : (item.category === 'foreign' ? 'مقاطع أجنبية' : (item.category === 'blender' ? 'بلندر ثلاثي الأبعاد' : item.category))));
 
         return `
           <tr data-id="${item.id}" data-index="${index}" draggable="true">

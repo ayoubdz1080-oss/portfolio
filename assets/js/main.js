@@ -39,7 +39,9 @@
   const I18N = {
     ar: {
       site_title: "أيوب | مونتير ومحرر فيديو سينمائي محترف",
+      nav_home: "الرئيسية",
       nav_about: "من أنا",
+      nav_creators: "صناع المحتوى",
       nav_showreel: "العرض السينمائي",
       nav_compare: "قبل وبعد",
       nav_projects: "معرض الأعمال",
@@ -58,10 +60,11 @@
       hero_desc: DATA.profile.bioAr,
       hero_cta_work: "مشاهدة معرض أعمالي",
       hero_cta_contact: "تواصل معي الآن",
+      hero_exp_pill: "<strong>+5</strong> سنوات خبرة موثقة",
       badge_views: "+100 مليون مشاهدة",
       badge_views_sub: "محققة لمشاريع العملاء",
       badge_color: "تلوين سينمائي 4K",
-      badge_color_sub: "DaVinci Resolve Studio",
+      badge_color_sub: "Premiere & After Effects",
 
       creators_badge: "شراكات نجاح كبرى",
       creators_title: "صناع محتوى <span>تشرفت بالعمل معهم</span>",
@@ -92,6 +95,7 @@
       filter_storytelling: "القصص والسرد القصصي",
       filter_gaming: "الألعاب",
       filter_foreign: "المقاطع الأجنبية",
+      filter_blender: "بلندر ثلاثي الأبعاد",
       projects_load_more: "عرض المزيد من الأعمال",
       projects_featured_badge: "عمل مميز",
       project_watch_btn: "مشاهدة الفيديو",
@@ -137,6 +141,7 @@
       form_type_gaming: "فيديو ألعاب (Gaming)",
       form_type_storytelling: "سرد قصصي ووثائقي (Storytelling)",
       form_type_foreign: "مقاطع أجنبية (Foreign Videos)",
+      form_type_blender: "بلندر ثلاثي الأبعاد (Blender 3D)",
       form_type_youtube: "فيديو يوتيوب احترافي",
       form_type_educational: "محتوى تعليمي وعلمي",
       form_type_shorts: "مقاطع قصيرة (Shorts / Reels)",
@@ -145,6 +150,22 @@
       form_message_ph: "أخبرني عن فكرة الفيديو، عدد الدقائق، والموعد المفضل للتسليم...",
       form_submit_wa: "إرسال عبر واتساب الآن",
       form_location: "الجزائر 🇩🇿",
+      contact_location_label: "الموقع الجغرافي:",
+      footer_location_text: "الجزائر (Algeria)",
+      modal_retry: "إعادة المحاولة",
+      modal_watch_yt: "تشغيل على YouTube",
+      review_badge_pill: "شاركنا تجربتك الحقيقية",
+      review_rating_label: "تقييمك لتجربة العمل (بالنجوم)",
+      review_rating_default: "5 من 5 - عمل ممتاز واحترافي جداً ⭐",
+      review_name_label: "الاسم أو اسم القناة <span style=\"color:#e54d42;\">*</span>",
+      review_name_ph: "مثال: يوتيوبر / صانع محتوى / أحمد",
+      review_role_label: "الصفة أو اسم القناة (اختياري)",
+      review_role_ph: "مثال: قناة ألعاب (500K مشترك) أو رائد أعمال",
+      review_avatar_label: "صورة شخصية أو شعار (اختياري)",
+      review_quote_label: "رأيك في تجربة العمل والمونتاج <span style=\"color:#e54d42;\">*</span>",
+      review_quote_ph: "شاركنا رأيك بصراحة: حول مستوى المونتاج، سرعة التسليم، دقة المؤثرات والالتزام...",
+      review_spam_note: "حماية من السبام: التقييمات تخضع لموافقة الإدارة قبل نشرها.",
+      review_submit_btn: "إرسال التقييم",
 
       footer_desc: "أيوب - محرر ومونتير فيديو سينمائي محترف من الجزائر بخبرة تتجاوز 5 سنوات. متخصص في صناعة فيديوهات عالية الاحتفاظ لكبار اليوتيوبرز وصناع المحتوى في الوطن العربي.",
       footer_quick_links: "روابط سريعة",
@@ -154,7 +175,9 @@
     },
     en: {
       site_title: "Ayoub | Professional Cinematic Video Editor",
+      nav_home: "Home",
       nav_about: "About Me",
+      nav_creators: "Creators",
       nav_showreel: "Showreel",
       nav_compare: "Before / After",
       nav_projects: "My Work",
@@ -163,7 +186,7 @@
       nav_workflow: "Workflow",
       nav_reviews: "Reviews",
       nav_contact: "Contact Me",
-      nav_whatsapp_btn: "Chat on WhatsApp",
+      nav_whatsapp_btn: "WhatsApp",
 
       hero_status: "Available for new projects",
       hero_brand_badge: "AYOUB • Passion for Crafting Moments",
@@ -173,10 +196,11 @@
       hero_desc: DATA.profile.bioEn,
       hero_cta_work: "View My Portfolio",
       hero_cta_contact: "Contact Me Now",
+      hero_exp_pill: "<strong>+5</strong> Years Verified Experience",
       badge_views: "100M+ Views",
       badge_views_sub: "Generated for clients",
       badge_color: "4K Color Grade",
-      badge_color_sub: "DaVinci Resolve Studio",
+      badge_color_sub: "Premiere Pro & After Effects",
 
       creators_badge: "Major Success Partnerships",
       creators_title: "Content Creators <span>I Proudly Collaborated With</span>",
@@ -207,6 +231,7 @@
       filter_storytelling: "Storytelling",
       filter_gaming: "Gaming",
       filter_foreign: "Foreign Videos",
+      filter_blender: "Blender 3D",
       projects_load_more: "Load More Projects",
       projects_featured_badge: "Featured",
       project_watch_btn: "Watch Video",
@@ -252,6 +277,7 @@
       form_type_gaming: "Gaming Video Editing",
       form_type_storytelling: "Storytelling & Documentary",
       form_type_foreign: "Foreign Videos",
+      form_type_blender: "Blender 3D Animation & VFX",
       form_type_youtube: "Professional YouTube Video",
       form_type_educational: "Educational & Scientific Content",
       form_type_shorts: "Short-Form (Shorts / Reels / TikTok)",
@@ -260,6 +286,22 @@
       form_message_ph: "Briefly describe your concept, footage length, and expected delivery date...",
       form_submit_wa: "Send via WhatsApp Now",
       form_location: "Algeria 🇩🇿",
+      contact_location_label: "Location:",
+      footer_location_text: "Algeria",
+      modal_retry: "Retry Player",
+      modal_watch_yt: "Watch on YouTube",
+      review_badge_pill: "Share Your Experience",
+      review_rating_label: "Rate Your Collaboration Experience",
+      review_rating_default: "5 out of 5 — Outstanding & Highly Professional ⭐",
+      review_name_label: "Your Name or Channel <span style=\"color:#e54d42;\">*</span>",
+      review_name_ph: "e.g. YouTuber / Content Creator / Alex",
+      review_role_label: "Role or Channel Info (Optional)",
+      review_role_ph: "e.g. Gaming Channel (500K Subscribers)",
+      review_avatar_label: "Avatar or Channel Logo (Optional)",
+      review_quote_label: "Your Feedback on Editing & Collaboration <span style=\"color:#e54d42;\">*</span>",
+      review_quote_ph: "Share your honest feedback on editing quality, pacing, delivery speed, and communication...",
+      review_spam_note: "Spam protection: Reviews are approved before publishing.",
+      review_submit_btn: "Submit Review",
 
       footer_desc: "Ayoub - Professional Cinematic Video Editor from Algeria with 5+ years of experience. Specializing in high-retention editing for prominent YouTube creators across the Middle East.",
       footer_quick_links: "Quick Navigation",
@@ -618,6 +660,7 @@
 
     renderCreators();
     renderShowreel();
+    initBeforeAfter();
     renderMetrics();
     renderSocials();
     updateTabCounters();
@@ -626,6 +669,10 @@
     renderSkills();
     renderWorkflow();
     renderReviews();
+    const curRatingEl = document.getElementById('rev-input-rating');
+    if (curRatingEl && typeof window.selectReviewRating === 'function') {
+      window.selectReviewRating(curRatingEl.value || 5);
+    }
 
     typingIndex = 0;
     charIndex = 0;
@@ -839,25 +886,48 @@
   }
   window.toggleCreators = toggleCreators;
 
+  const CREATOR_ROLE_EN_FALLBACK = {
+    'تحديات': 'Challenges & Entertainment',
+    'التحديات': 'Challenges & Entertainment',
+    'يوتيوبر وصانع محتوى': 'YouTuber & Content Creator',
+    'صانع محتوى العاب': 'Gaming Content Creator',
+    'تحديات ومغامرات شبابية': 'Youth Challenges & Adventures',
+    'محتوى ترفيهي وتحديات حماسية': 'Entertainment & High-Energy Challenges',
+    'صانع محتوى ألعاب وبثوث حية': 'Gaming Creator & Live Streamer',
+    'تحديات وفيديوهات تفاعلية': 'Challenges & Interactive Videos',
+    'تحديات ويوميات ترفيهية': 'Challenges & Lifestyle Vlogs',
+    'محتوى ألعاب وتحديات': 'Gaming & Challenge Content',
+    'سرد قصصي وتاريخي مشوق': 'Storytelling & Historical Narratives',
+    'سرد قصصي ومحتوى وثائقي': 'Storytelling & Documentary Content',
+    'تحديات وألعاب': 'Challenges & Gaming',
+    'تطوير الذات': 'Self-Development',
+    'سرد القصص': 'Storytelling & Documentary',
+    'الانتقاد': 'Commentary & Critique'
+  };
+
   function renderCreators() {
     const container = document.getElementById('creators-container');
     if (!container) return;
 
+    const isAr = currentLang === 'ar';
     const list = (DATA.creators || []).filter(c => c.enabled !== false);
     const loadMoreWrap = document.getElementById('creators-load-more-wrap');
 
     if (list.length === 0) {
-      container.innerHTML = '<p style="text-align: center; color: var(--text-muted); grid-column: 1/-1;">لا يوجد صناع محتوى مضافين حالياً</p>';
+      container.innerHTML = `<p style="text-align: center; color: var(--text-muted); grid-column: 1/-1;">${isAr ? 'لا يوجد صناع محتوى مضافين حالياً' : 'No content creators listed yet'}</p>`;
       if (loadMoreWrap) loadMoreWrap.style.display = 'none';
       return;
     }
 
-    const subLabel = currentLang === 'ar' ? 'مشترك' : 'Subscribers';
+    const subLabel = isAr ? 'مشترك' : 'Subscribers';
 
     container.innerHTML = list.map((c, idx) => {
+      const displayName = isAr ? c.name : (c.nameEn || c.name);
+      const rawRole = c.role || '';
+      const displayRole = isAr ? rawRole : (c.roleEn || CREATOR_ROLE_EN_FALLBACK[rawRole.trim()] || rawRole);
       const subsFormatted = formatSubscriberCount(c.subscribers);
       const subsBadge = subsFormatted ? `
-        <div class="creator-subs-badge" title="${c.name} - ${subsFormatted} ${subLabel}">
+        <div class="creator-subs-badge" title="${displayName} - ${subsFormatted} ${subLabel}">
           <i class="ri-user-follow-line"></i>
           <span class="creator-subs-num">${subsFormatted}</span>
           <span class="creator-subs-label">${subLabel}</span>
@@ -869,17 +939,17 @@
       const animDelay = (creatorsExpanded && idx >= 10) ? ` style="animation-delay: ${(idx - 10) * 0.04}s;"` : '';
 
       const cardTag = c.channelUrl ? 'a' : 'div';
-      const linkAttrs = c.channelUrl ? ` href="${c.channelUrl}" target="_blank" rel="noopener noreferrer" title="${c.name} - YouTube Channel"` : '';
+      const linkAttrs = c.channelUrl ? ` href="${c.channelUrl}" target="_blank" rel="noopener noreferrer" title="${displayName} - YouTube Channel"` : '';
 
       return `
         <${cardTag}${linkAttrs} class="creator-card${isHidden}${animClass}"${animDelay}>
           <div class="creator-avatar-wrap">
-            <img src="${resolveAssetUrl(c.avatar) || 'assets/img/avatar-placeholder.svg'}" alt="${c.name}" class="creator-avatar" onerror="window.handleImgFallback ? window.handleImgFallback(this, '${(c.avatar || '').replace(/'/g, '')}', 'assets/img/avatar-placeholder.svg') : (this.src='assets/img/avatar-placeholder.svg')">
+            <img src="${resolveAssetUrl(c.avatar) || 'assets/img/avatar-placeholder.svg'}" alt="${displayName}" class="creator-avatar" onerror="window.handleImgFallback ? window.handleImgFallback(this, '${(c.avatar || '').replace(/'/g, '')}', 'assets/img/avatar-placeholder.svg') : (this.src='assets/img/avatar-placeholder.svg')">
             <div class="creator-yt-badge"><i class="ri-youtube-fill"></i></div>
           </div>
-          <div class="creator-name">${c.name}</div>
+          <div class="creator-name">${displayName}</div>
           ${subsBadge}
-          <div class="creator-role">${c.role || ''}</div>
+          <div class="creator-role">${displayRole}</div>
         </${cardTag}>
       `;
     }).join('');
@@ -898,6 +968,7 @@
   function renderShowreel() {
     const s = DATA.showreel;
     if (!s) return;
+    const isAr = currentLang === 'ar';
     const section = document.getElementById('showreel');
     if (section && s.enabled === false) {
       section.style.display = 'none';
@@ -909,13 +980,23 @@
     const cover = document.getElementById('showreel-cover-img');
     if (cover && s.coverImage) cover.src = resolveAssetUrl(s.coverImage);
 
+    const badgePillSpan = document.querySelector('#showreel-badge-pill span');
+    if (badgePillSpan) {
+      const badgeTxt = isAr ? (s.overlayBadge || I18N.ar.showreel_res) : (s.overlayBadgeEn || I18N.en.showreel_res);
+      badgePillSpan.textContent = badgeTxt;
+    }
+
     const duration = document.getElementById('showreel-duration-tag');
-    if (duration && s.overlayDuration) duration.innerHTML = `<i class="ri-time-line"></i> ${s.overlayDuration}`;
+    if (duration && s.overlayDuration) {
+      const durTxt = isAr ? s.overlayDuration : (s.overlayDurationEn || s.overlayDuration.replace('دقيقة', 'min'));
+      duration.innerHTML = `<i class="ri-time-line"></i> ${durTxt}`;
+    }
 
     const titleMeta = document.getElementById('showreel-meta-title');
     if (titleMeta) {
-      if (s.overlayTitle) {
-        titleMeta.textContent = s.overlayTitle;
+      const titleTxt = isAr ? s.overlayTitle : (s.overlayTitleEn || s.overlayTitle);
+      if (titleTxt) {
+        titleMeta.textContent = titleTxt;
         titleMeta.style.display = '';
       } else {
         titleMeta.textContent = '';
@@ -924,7 +1005,10 @@
     }
 
     const audioMeta = document.getElementById('showreel-meta-audio');
-    if (audioMeta && s.overlayAudio) audioMeta.innerHTML = `<i class="ri-volume-up-line"></i> ${s.overlayAudio}`;
+    if (audioMeta && s.overlayAudio) {
+      const audioTxt = isAr ? s.overlayAudio : (s.overlayAudioEn || s.overlayAudio);
+      audioMeta.innerHTML = `<i class="ri-volume-up-line"></i> ${audioTxt}`;
+    }
   }
 
   // --- BEFORE / AFTER COLOR GRADING COMPARISON SLIDER ---
@@ -933,6 +1017,8 @@
     const beforeImg = document.getElementById('compare-before-img');
     const divider = document.getElementById('compare-divider');
     if (!container || !beforeImg || !divider) return;
+
+    const isAr = currentLang === 'ar';
 
     // Load active example from DATA.colorGrading
     const cg = DATA.colorGrading;
@@ -948,8 +1034,8 @@
 
         if (beforeEl && ex.beforeImage) beforeEl.src = resolveAssetUrl(ex.beforeImage);
         if (afterEl && ex.afterImage) afterEl.src = resolveAssetUrl(ex.afterImage);
-        if (beforeLbl && ex.beforeLabel) beforeLbl.textContent = ex.beforeLabel;
-        if (afterLbl && ex.afterLabel) afterLbl.textContent = ex.afterLabel;
+        if (beforeLbl) beforeLbl.textContent = isAr ? (ex.beforeLabel || I18N.ar.badge_raw) : (ex.beforeLabelEn || I18N.en.badge_raw);
+        if (afterLbl) afterLbl.textContent = isAr ? (ex.afterLabel || I18N.ar.badge_graded) : (ex.afterLabelEn || I18N.en.badge_graded);
       }
 
       applyExample(activeEx);
@@ -958,7 +1044,7 @@
         presetsWrap.style.display = 'flex';
         presetsWrap.innerHTML = cg.examples.map((ex, i) => `
           <button type="button" class="compare-preset-btn ${ex.id === activeEx.id ? 'active' : ''}" onclick="window.switchComparePreset('${ex.id}', this)">
-            ${ex.title || `نموذج ${i + 1}`}
+            ${isAr ? (ex.title || `نموذج ${i + 1}`) : (ex.titleEn || `Preset ${i + 1}`)}
           </button>
         `).join('');
 
@@ -1018,18 +1104,21 @@
     const countStorytelling = projects.filter(p => p.category === 'storytelling').length;
     const countGaming = projects.filter(p => p.category === 'gaming').length;
     const countForeign = projects.filter(p => p.category === 'foreign').length;
+    const countBlender = projects.filter(p => p.category === 'blender').length;
 
     const elAll = document.getElementById('counter-all');
     const elChallenges = document.getElementById('counter-challenges');
     const elStorytelling = document.getElementById('counter-storytelling');
     const elGaming = document.getElementById('counter-gaming');
     const elForeign = document.getElementById('counter-foreign');
+    const elBlender = document.getElementById('counter-blender');
 
     if (elAll) elAll.textContent = countAll;
     if (elChallenges) elChallenges.textContent = countChallenges;
     if (elStorytelling) elStorytelling.textContent = countStorytelling;
     if (elGaming) elGaming.textContent = countGaming;
     if (elForeign) elForeign.textContent = countForeign;
+    if (elBlender) elBlender.textContent = countBlender;
   }
 
   // --- PORTFOLIO FILTERING & PAGINATION ---
@@ -1070,9 +1159,11 @@
 
     if (filtered.length === 0) {
       if (loadMoreBtn) loadMoreBtn.classList.add('hidden');
+      const emptyIcon = filter === 'blender' ? 'ri-box-3-line' : 'ri-global-line';
+      const emptyColor = filter === 'blender' ? '#fb923c' : '#34d399';
       container.innerHTML = `
         <div class="projects__empty-state" style="grid-column: 1 / -1; text-align: center; padding: 4rem 1.5rem; background: rgba(23, 21, 18, 0.45); border: 1px dashed rgba(200, 157, 92, 0.25); border-radius: 1.25rem; margin: 1rem 0;">
-          <i class="ri-global-line" style="font-size: 3rem; display: block; margin-bottom: 1.25rem; color: #34d399; opacity: 0.85;"></i>
+          <i class="${emptyIcon}" style="font-size: 3rem; display: block; margin-bottom: 1.25rem; color: ${emptyColor}; opacity: 0.85;"></i>
           <h4 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.6rem; color: #f5f5f7;">${isAr ? 'لا توجد فيديوهات في هذا التصنيف حالياً' : 'No videos in this category yet'}</h4>
           <p style="font-size: 0.95rem; color: #a1a1aa; max-width: 440px; margin: 0 auto; line-height: 1.6;">${isAr ? 'يمكنك إضافة وإدارة مقاطع الفيديو بسهولة من خلال لوحة التحكم.' : 'You can easily add and manage videos via the Admin Dashboard.'}</p>
         </div>
@@ -1297,9 +1388,9 @@
     container.innerHTML = displayed.map(t => {
       const starCount = Math.min(5, Math.max(1, Number(t.rating) || 5));
       const starsHtml = '★'.repeat(starCount) + '☆'.repeat(5 - starCount);
-      const text = t.comment || t.review || t.quoteAr || '';
-      const name = t.name || (isAr ? t.nameAr : t.nameEn) || 'عميل';
-      const role = t.role || (isAr ? t.roleAr : t.roleEn) || '';
+      const text = isAr ? (t.comment || t.review || t.quoteAr || '') : (t.commentEn || t.reviewEn || t.quoteEn || t.comment || t.review || '');
+      const name = isAr ? (t.name || t.nameAr || 'عميل') : (t.nameEn || t.name || 'Client');
+      const role = isAr ? (t.role || t.roleAr || '') : (t.roleEn || t.role || '');
       const initial = name.trim().charAt(0).toUpperCase() || 'A';
       
       const avatarHtml = t.avatar && t.avatar.length > 5 && !t.avatar.includes('avatar-placeholder.svg')
@@ -1310,7 +1401,9 @@
         ? `<span class="yt-review-pinned"><i class="ri-pushpin-fill"></i> ${isAr ? 'مثبت من أيوب' : 'Pinned by Ayoub'}</span>` 
         : '';
 
-      const dateStr = t.dateFormatted || (t.date ? new Date(t.date).toLocaleDateString(isAr ? 'ar-EG' : 'en-US') : '');
+      const dateStr = isAr
+        ? (t.dateFormatted || (t.date ? new Date(t.date).toLocaleDateString('ar-EG') : ''))
+        : (t.dateFormattedEn || (t.date ? new Date(t.date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : (t.dateFormatted || '')));
 
       return `
         <div class="yt-review-item">
@@ -1440,7 +1533,8 @@
         startTime = proj.startTime || 0;
         videoTitle = isAr ? proj.titleAr : (proj.titleEn || proj.titleAr);
         const tag = (I18N[currentLang] && I18N[currentLang].project_channel_tag) ? I18N[currentLang].project_channel_tag : 'القناة';
-        videoCreator = `${tag}: ${proj.creator}`;
+        const creatorName = isAr ? proj.creator : (proj.creatorEn || proj.creator);
+        videoCreator = `${tag}: ${creatorName}`;
       } else {
         rawSource = targetId;
         videoTitle = isAr ? 'معاينة الفيديو' : 'Video Preview';
@@ -1585,6 +1679,7 @@
 
     const label = document.getElementById('star-rating-label');
     if (label) {
+      const isAr = currentLang === 'ar';
       const labelsAr = {
         1: '1 من 5 - تجربة غير مرضية',
         2: '2 من 5 - مقبولة وبحاجة لتحسين',
@@ -1592,7 +1687,14 @@
         4: '4 من 5 - ممتازة جداً',
         5: '5 من 5 - عمل ممتاز واحترافي جداً ⭐'
       };
-      label.textContent = labelsAr[val] || `${val} من 5 ⭐`;
+      const labelsEn = {
+        1: '1 out of 5 — Needs Improvement',
+        2: '2 out of 5 — Fair Experience',
+        3: '3 out of 5 — Good Collaboration',
+        4: '4 out of 5 — Great Quality & Speed',
+        5: '5 out of 5 — Outstanding & Highly Professional ⭐'
+      };
+      label.textContent = isAr ? (labelsAr[val] || `${val} من 5 ⭐`) : (labelsEn[val] || `${val} out of 5 ⭐`);
     }
   };
 
@@ -1665,7 +1767,7 @@
     const submitBtn = document.getElementById('rev-submit-btn');
     if (submitBtn) {
       submitBtn.disabled = true;
-      submitBtn.innerHTML = '<i class="ri-loader-4-line spin"></i> جاري الإرسال...';
+      submitBtn.innerHTML = `<i class="ri-loader-4-line spin"></i> ${currentLang === 'ar' ? 'جاري الإرسال...' : 'Sending...'}`;
     }
 
     try {
@@ -1708,7 +1810,8 @@
     } finally {
       if (submitBtn) {
         submitBtn.disabled = false;
-        submitBtn.innerHTML = '<i class="ri-send-plane-2-fill"></i> إرسال التقييم';
+        const submitLabel = (I18N[currentLang] && I18N[currentLang].review_submit_btn) || 'إرسال التقييم';
+        submitBtn.innerHTML = `<i class="ri-send-plane-2-fill"></i> <span data-i18n="review_submit_btn">${submitLabel}</span>`;
       }
     }
   };

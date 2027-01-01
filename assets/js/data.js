@@ -1,13 +1,13 @@
 /**
  * ====================================================================
  * AYOUB | PROFESSIONAL VIDEO EDITOR PORTFOLIO DATA (AUTO-SYNCED FROM SQLITE)
- * Last updated: 2026-12-02T17:45:24.796Z
+ * Last updated: 2027-01-01T13:32:22.605Z
  * ====================================================================
  */
 
 window.AYOUB_DATA = {
-  "revision": 9,
-  "lastUpdated": "2026-12-02T17:45:24.796Z",
+  "revision": 10,
+  "lastUpdated": "2027-01-01T13:32:22.605Z",
   "profile": {
     "name": "Ayoub",
     "nameAr": "أيوب",
@@ -59,7 +59,9 @@ window.AYOUB_DATA = {
       "role": "تحديات",
       "avatar": "assets/uploads/800_50e7ce16ac-1795364514358-9706.jpg",
       "channelUrl": "https://www.youtube.com/@POWR-Esports/videos",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "POWR eSports",
+      "roleEn": "Challenges & Entertainment"
     },
     {
       "id": "creator-1",
@@ -68,7 +70,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_161013019-1794755413034-4827.png",
       "channelUrl": "https://www.youtube.com/@AboFlah",
       "enabled": true,
-      "subscribers": "50.8M"
+      "subscribers": "50.8M",
+      "nameEn": "AboFlah",
+      "roleEn": "YouTuber & Content Creator"
     },
     {
       "id": "creator-1795200206140",
@@ -77,7 +81,9 @@ window.AYOUB_DATA = {
       "role": "صانع محتوى العاب",
       "avatar": "assets/uploads/image_2026-11-20_194314094-1795200194108-2273.png",
       "channelUrl": "https://www.youtube.com/@Aboflah_Gaming",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "AboFlah Gaming",
+      "roleEn": "Gaming Content Creator"
     },
     {
       "id": "creator-2",
@@ -86,7 +92,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_161109019-1794755469042-5835.png",
       "channelUrl": "https://www.youtube.com/@Abunoo7",
       "enabled": true,
-      "subscribers": "14.1M"
+      "subscribers": "14.1M",
+      "nameEn": "Abu Nouh",
+      "roleEn": "Youth Challenges & Adventures"
     },
     {
       "id": "creator-3",
@@ -95,7 +103,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_161222974-1794755542986-2840.png",
       "channelUrl": "https://www.youtube.com/channel/UCOWtG28dFZajzfgr38CKg2g/videos",
       "enabled": true,
-      "subscribers": "4.33M"
+      "subscribers": "4.33M",
+      "nameEn": "Faris",
+      "roleEn": "Entertainment & High-Energy Challenges"
     },
     {
       "id": "creator-4",
@@ -104,7 +114,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_161349374-1794755629385-6495.png",
       "channelUrl": "https://www.youtube.com/channel/UCesOgVkywcnbAtyNf-XZ4AA",
       "enabled": true,
-      "subscribers": "11.8M"
+      "subscribers": "11.8M",
+      "nameEn": "Mojrem Gamer",
+      "roleEn": "Gaming Creator & Live Streamer"
     },
     {
       "id": "creator-5",
@@ -113,7 +125,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_161446286-1794755686300-2561.png",
       "channelUrl": "https://www.youtube.com/channel/UC4kb-WfHhIQoKyd6ixL9kWw?app=desktop",
       "enabled": true,
-      "subscribers": "5.41M"
+      "subscribers": "5.41M",
+      "nameEn": "Kmostka",
+      "roleEn": "Challenges & Interactive Videos"
     },
     {
       "id": "creator-6",
@@ -122,7 +136,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_161746295-1794755866320-2209.png",
       "channelUrl": "https://www.youtube.com/@xBear1",
       "enabled": true,
-      "subscribers": "1.6M"
+      "subscribers": "1.6M",
+      "nameEn": "Abu Abed",
+      "roleEn": "Challenges & Lifestyle Vlogs"
     },
     {
       "id": "creator-7",
@@ -131,7 +147,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_162058454-1794756058469-7708.png",
       "channelUrl": "https://www.youtube.com/user/d7oomy999",
       "enabled": true,
-      "subscribers": "10.4M"
+      "subscribers": "10.4M",
+      "nameEn": "Dhoom",
+      "roleEn": "Gaming & Challenge Content"
     },
     {
       "id": "creator-9",
@@ -140,7 +158,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_162241198-1794756161212-844.png",
       "channelUrl": "https://www.youtube.com/@the_horror",
       "enabled": true,
-      "subscribers": "6.79M"
+      "subscribers": "6.79M",
+      "nameEn": "Muhannad Al-Suyouf",
+      "roleEn": "Storytelling & Historical Narratives"
     },
     {
       "id": "creator-8",
@@ -149,7 +169,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_162517440-1794756317461-856.png",
       "channelUrl": "https://www.youtube.com/@AnasAction",
       "enabled": true,
-      "subscribers": "4.83M"
+      "subscribers": "4.83M",
+      "nameEn": "Anas Action",
+      "roleEn": "Storytelling & Documentary Content"
     },
     {
       "id": "creator-10",
@@ -158,7 +180,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_162702250-1794756422265-7970.png",
       "channelUrl": "https://www.youtube.com/@VIRUS0",
       "enabled": true,
-      "subscribers": "3.96M"
+      "subscribers": "3.96M",
+      "nameEn": "Virus",
+      "roleEn": "Gaming & Challenge Content"
     },
     {
       "id": "creator-11",
@@ -167,7 +191,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_163012385-1794756612411-9900.png",
       "channelUrl": "https://www.youtube.com/channel/UCi2pntVKiXpmrEIrZtiytjg/videos?view=0&sort=da",
       "enabled": true,
-      "subscribers": "4.82M"
+      "subscribers": "4.82M",
+      "nameEn": "Rakan",
+      "roleEn": "Challenges & Gaming"
     },
     {
       "id": "creator-12",
@@ -176,7 +202,9 @@ window.AYOUB_DATA = {
       "avatar": "assets/uploads/image_2026-11-15_163158770-1794756718787-3514.png",
       "channelUrl": "https://www.youtube.com/channel/UCeVVAIFkyCtaOsdzv-aMAQw",
       "enabled": true,
-      "subscribers": "2.4M"
+      "subscribers": "2.4M",
+      "nameEn": "Rayan",
+      "roleEn": "Challenges & Interactive Videos"
     },
     {
       "id": "creator-abdullah-yw",
@@ -185,7 +213,9 @@ window.AYOUB_DATA = {
       "role": "تطوير الذات",
       "avatar": "assets/uploads/creator-abdullah-yw.jpg",
       "channelUrl": "https://www.youtube.com/@Abdullah_yw",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "Abdullah Al-Alawi",
+      "roleEn": "Self-Development"
     },
     {
       "id": "creator-d7man",
@@ -194,7 +224,9 @@ window.AYOUB_DATA = {
       "role": "سرد القصص",
       "avatar": "assets/uploads/creator-d7man.jpg",
       "channelUrl": "https://www.youtube.com/@D7MANc",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "D7MAN",
+      "roleEn": "Storytelling & Documentary"
     },
     {
       "id": "creator-omar-abdulrahman",
@@ -203,7 +235,9 @@ window.AYOUB_DATA = {
       "role": "سرد القصص",
       "avatar": "assets/uploads/creator-omar-abdulrahman.jpg",
       "channelUrl": "https://www.youtube.com/@Omar_Abdulrahman",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "Omar Abdulrahman",
+      "roleEn": "Storytelling & Documentary"
     },
     {
       "id": "creator-mn8ar",
@@ -212,7 +246,9 @@ window.AYOUB_DATA = {
       "role": "الانتقاد",
       "avatar": "assets/uploads/creator-mn8ar.jpg",
       "channelUrl": "https://www.youtube.com/@mn8artube",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "Mn8ar",
+      "roleEn": "Commentary & Critique"
     },
     {
       "id": "creator-dzz",
@@ -221,7 +257,9 @@ window.AYOUB_DATA = {
       "role": "سرد القصص",
       "avatar": "assets/uploads/creator-dzz.jpg",
       "channelUrl": "https://www.youtube.com/@DZZ",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "DZZ",
+      "roleEn": "Storytelling & Documentary"
     },
     {
       "id": "creator-dzztoria",
@@ -230,7 +268,9 @@ window.AYOUB_DATA = {
       "role": "سرد القصص",
       "avatar": "assets/uploads/creator-dzztoria.jpg",
       "channelUrl": "https://www.youtube.com/@DZZTORIA",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "DZZ | HISTORIA",
+      "roleEn": "Storytelling & History"
     },
     {
       "id": "creator-mrfifasa",
@@ -239,7 +279,9 @@ window.AYOUB_DATA = {
       "role": "التحديات",
       "avatar": "assets/uploads/creator-mrfifasa.jpg",
       "channelUrl": "https://www.youtube.com/@MrFifaSA_SaadAlsmari",
-      "enabled": true
+      "enabled": true,
+      "nameEn": "MrFifaSA | Saad Alsmari",
+      "roleEn": "Challenges & Entertainment"
     }
   ],
   "colorGrading": {
@@ -257,7 +299,10 @@ window.AYOUB_DATA = {
         "afterImage": "assets/uploads/C0006-00_00_13_31-Still003-1794582048804-4687.jpg",
         "beforeLabel": "التصوير الخام S-LOG",
         "afterLabel": "تلوين سينمائي 4K + VFX",
-        "isDefault": true
+        "isDefault": true,
+        "titleEn": "Cinematic Grade Preset 1 (S-Log RAW to Rec.709)",
+        "beforeLabelEn": "RAW S-LOG FOOTAGE",
+        "afterLabelEn": "4K CINEMATIC GRADE + VFX"
       }
     ]
   },
@@ -273,7 +318,9 @@ window.AYOUB_DATA = {
     "overlayBadge": "دقة 4K فائقة • 60 إطار",
     "overlayDuration": "30:00",
     "overlayTitle": "",
-    "overlayAudio": "5.1 Surround Sound Design"
+    "overlayAudio": "5.1 Surround Sound Design",
+    "overlayBadgeEn": "4K Ultra HD • 60 FPS",
+    "overlayAudioEn": "5.1 Surround Sound Design"
   },
   "testimonials": [
     {
@@ -291,7 +338,11 @@ window.AYOUB_DATA = {
       "isPinned": false,
       "isVerified": false,
       "createdAt": 1795453662237,
-      "ip": "::1"
+      "ip": "::1",
+      "nameEn": "POWR",
+      "roleEn": "7M Subscribers",
+      "commentEn": "One of the best video editors we've ever collaborated with — always delivers right on schedule.",
+      "reviewEn": "One of the best video editors we've ever collaborated with — always delivers right on schedule."
     }
   ],
   "contact": {

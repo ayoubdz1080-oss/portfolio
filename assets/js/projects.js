@@ -1,7 +1,7 @@
 /**
  * ====================================================================
  * AYOUB VIDEO EDITOR - PROJECTS DATA ENGINE (AUTO-SYNCED FROM SQLITE)
- * Last updated: 2026-12-02T17:45:24.796Z
+ * Last updated: 2027-01-01T13:32:22.605Z
  * ====================================================================
  */
 
@@ -17,7 +17,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "AboFlah",
     "category": "challenges",
     "titleAr": "سويت قصة رونالدو الظاهرة في المباراة الخيرية🤕😳!",
-    "titleEn": "سويت قصة رونالدو الظاهرة في المباراة الخيرية🤕😳!",
+    "titleEn": "I Recreated Ronaldo Nazario's Story in the Charity Match! 🤕😳",
     "thumbnail": "https://i.ytimg.com/vi/ruDHeqLVkEo/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/ruDHeqLVkEo/hqdefault.jpg",
     "isFeatured": true
@@ -33,7 +33,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "ابو نوح",
     "category": "challenges",
     "titleAr": "ملاكمة باور .. ( تصفيه المشاكل🔥🤯!!)",
-    "titleEn": "ملاكمة باور .. ( تصفيه المشاكل🔥🤯!!)",
+    "titleEn": "POWR Boxing — Settling Scores in the Ring! 🔥🤯",
     "thumbnail": "https://i.ytimg.com/vi/7MGdv-RZkMA/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/7MGdv-RZkMA/hqdefault.jpg",
     "isFeatured": false
@@ -49,7 +49,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "ابو نوح",
     "category": "challenges",
     "titleAr": "🚨أعضاء باور ضد 100شرطي.. والجائزة ٥٠ ألف!🔥",
-    "titleEn": "🚨أعضاء باور ضد 100شرطي.. والجائزة ٥٠ ألف!🔥",
+    "titleEn": "POWR Members vs. 100 Police Officers — $50,000 Prize! 🚨🔥",
     "thumbnail": "https://i.ytimg.com/vi/1sFMrylREVY/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/1sFMrylREVY/hqdefault.jpg",
     "isFeatured": true
@@ -65,7 +65,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "ابو نوح",
     "category": "challenges",
     "titleAr": "وش يصير إذا سويت عصابه في قصر باور🔥💀 !",
-    "titleEn": "وش يصير إذا سويت عصابه في قصر باور🔥💀 !",
+    "titleEn": "What Happens When You Form a Gang in the POWR Mansion?! 🔥💀",
     "thumbnail": "https://i.ytimg.com/vi/MfZTT7NeznQ/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/MfZTT7NeznQ/hqdefault.jpg",
     "isFeatured": true
@@ -81,7 +81,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "ابو نوح",
     "category": "challenges",
     "titleAr": "الصناديق المجهولة📦 (صندوق بـ10$ ضد صندوق بـ10,000$!😨🔥)",
-    "titleEn": "الصناديق المجهولة📦 (صندوق بـ10$ ضد صندوق بـ10,000$!😨🔥)",
+    "titleEn": "Mystery Boxes ($10 Box vs. $10,000 Box!) 📦😨🔥",
     "thumbnail": "https://i.ytimg.com/vi/4oBEQT3Jdlc/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/4oBEQT3Jdlc/hqdefault.jpg",
     "isFeatured": false
@@ -97,7 +97,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "فارس | Faris",
     "category": "challenges",
     "titleAr": "خليت شونق يتحدى اقوى 5 رياضيين !!",
-    "titleEn": "خليت شونق يتحدى اقوى 5 رياضيين !!",
+    "titleEn": "I Made ShongxBong Challenge the 5 Strongest Athletes!!",
     "thumbnail": "https://i.ytimg.com/vi/AT1OEZtWod8/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/AT1OEZtWod8/hqdefault.jpg",
     "isFeatured": false
@@ -113,7 +113,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "فارس | Faris",
     "category": "challenges",
     "titleAr": "جربت اسوء 5 فنادق في العالم !!",
-    "titleEn": "جربت اسوء 5 فنادق في العالم !!",
+    "titleEn": "I Stayed at the 5 Worst Hotels in the World!!",
     "thumbnail": "https://i.ytimg.com/vi/X9MZf04nXM8/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/X9MZf04nXM8/hqdefault.jpg",
     "isFeatured": false
@@ -129,7 +129,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "فارس | Faris",
     "category": "challenges",
     "titleAr": "جربت اخطر 5 حوادث ممكن تقتلك 💀!!",
-    "titleEn": "جربت اخطر 5 حوادث ممكن تقتلك 💀!!",
+    "titleEn": "I Tested the 5 Most Dangerous Stunts That Could Kill You 💀!!",
     "thumbnail": "https://i.ytimg.com/vi/bX2ng0_qgCI/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/bX2ng0_qgCI/hqdefault.jpg",
     "isFeatured": false
@@ -145,7 +145,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "MjrmGames",
     "category": "challenges",
     "titleAr": "24 ساعة في ابها 😎👌",
-    "titleEn": "24 ساعة في ابها 😎👌",
+    "titleEn": "24 Hours Exploring Abha 😎👌",
     "thumbnail": "https://i.ytimg.com/vi/QH5tx78KK94/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/QH5tx78KK94/hqdefault.jpg",
     "isFeatured": false
@@ -161,7 +161,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "كمستكا",
     "category": "challenges",
     "titleAr": "حولت برقر الى سيارة !! (خرب الفرامل😂💔)",
-    "titleEn": "حولت برقر الى سيارة !! (خرب الفرامل😂💔)",
+    "titleEn": "I Turned a Burger Into a Real Car!! (Brakes Failed 😂💔)",
     "thumbnail": "https://i.ytimg.com/vi/KuvO9dJKcC0/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/KuvO9dJKcC0/hqdefault.jpg",
     "isFeatured": false
@@ -177,7 +177,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "كمستكا",
     "category": "challenges",
     "titleAr": "خليت شايب يعيش حياة المراهقين !!",
-    "titleEn": "خليت شايب يعيش حياة المراهقين !!",
+    "titleEn": "Letting an Elderly Man Live Like a Teenager for a Day!!",
     "thumbnail": "https://i.ytimg.com/vi/mZHi-MNCRDg/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/mZHi-MNCRDg/hqdefault.jpg",
     "isFeatured": false
@@ -193,7 +193,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "كمستكا",
     "category": "challenges",
     "titleAr": "ما اقدر اقول لهذا العامل لا !!",
-    "titleEn": "ما اقدر اقول لهذا العامل لا !!",
+    "titleEn": "I Can't Say No to This Worker Challenge!!",
     "thumbnail": "https://i.ytimg.com/vi/_Wo7HvAm5ME/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/_Wo7HvAm5ME/hqdefault.jpg",
     "isFeatured": false
@@ -209,7 +209,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "xBear | ابو عابد الشمري",
     "category": "challenges",
     "titleAr": "اللي يضحك يدفع مع اعضاء باور #4 😂💸",
-    "titleEn": "اللي يضحك يدفع مع اعضاء باور #4 😂💸",
+    "titleEn": "You Laugh, You Pay with POWR Members #4 😂💸",
     "thumbnail": "https://i.ytimg.com/vi/e6mxUptCbuE/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/e6mxUptCbuE/hqdefault.jpg",
     "isFeatured": false
@@ -225,7 +225,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "xBear | ابو عابد الشمري",
     "category": "challenges",
     "titleAr": "مين يسوي اقوى حلا في باور 🤔 ( حلا الردميه والشاني 😍😂 )",
-    "titleEn": "مين يسوي اقوى حلا في باور 🤔 ( حلا الردميه والشاني 😍😂 )",
+    "titleEn": "Who Makes the Best Dessert in POWR? 🤔😍",
     "thumbnail": "https://i.ytimg.com/vi/xJjbvRtN5XU/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/xJjbvRtN5XU/hqdefault.jpg",
     "isFeatured": false
@@ -241,7 +241,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "xBear | ابو عابد الشمري",
     "category": "challenges",
     "titleAr": "المكتبة الصامتة مع اعضاء باور #2 🤫 ( بطاقة جديده 🤔🔥 )",
-    "titleEn": "المكتبة الصامتة مع اعضاء باور #2 🤫 ( بطاقة جديده 🤔🔥 )",
+    "titleEn": "Silent Library Challenge with POWR Members #2 🤫🔥",
     "thumbnail": "https://i.ytimg.com/vi/et5u1u7BolY/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/et5u1u7BolY/hqdefault.jpg",
     "isFeatured": false
@@ -257,7 +257,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "d7oomy_999 | دحومي٩٩٩",
     "category": "challenges",
     "titleAr": "فيفا 26 - بنتيكي ما له حل ! 😱🔥 | FC 26",
-    "titleEn": "فيفا 26 - بنتيكي ما له حل ! 😱🔥 | FC 26",
+    "titleEn": "FC 26 Ultimate Team — Benteke Is Unstoppable! 😱🔥",
     "thumbnail": "https://i.ytimg.com/vi/0nZIJgUs2ZA/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/0nZIJgUs2ZA/hqdefault.jpg",
     "isFeatured": false
@@ -273,7 +273,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "VIRUS",
     "category": "challenges",
     "titleAr": "هل بطلع من باور ؟؟؟؟؟؟؟؟",
-    "titleEn": "هل بطلع من باور ؟؟؟؟؟؟؟؟",
+    "titleEn": "Am I Leaving POWR?!",
     "thumbnail": "https://i.ytimg.com/vi/hvroH-87-m8/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/hvroH-87-m8/hqdefault.jpg",
     "isFeatured": false
@@ -289,7 +289,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "POWR Rakan",
     "category": "challenges",
     "titleAr": "مقلبت و داهمت اعضاء باور وهم نايمين ! (احلام العصر 😂)",
-    "titleEn": "مقلبت و داهمت اعضاء باور وهم نايمين ! (احلام العصر 😂)",
+    "titleEn": "I Pranked & Raided POWR Members While They Were Sleeping! 😂",
     "thumbnail": "https://i.ytimg.com/vi/WjO0npnYRPg/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/WjO0npnYRPg/hqdefault.jpg",
     "isFeatured": false
@@ -305,7 +305,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "POWR Rayan",
     "category": "challenges",
     "titleAr": "بداية جديدة !",
-    "titleEn": "بداية جديدة !",
+    "titleEn": "A Brand New Beginning!",
     "thumbnail": "https://i.ytimg.com/vi/qKf9r5VReZQ/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/qKf9r5VReZQ/hqdefault.jpg",
     "isFeatured": false
@@ -321,7 +321,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "MrFifaSA",
     "category": "challenges",
     "titleAr": "شَطْحات: الصندوق مع أبو نوح",
-    "titleEn": "شَطْحات: الصندوق مع أبو نوح",
+    "titleEn": "Shat'hat: The Box Challenge with Abu Nouh",
     "thumbnail": "https://i.ytimg.com/vi/eO6IwfcG6ww/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/eO6IwfcG6ww/hqdefault.jpg",
     "isFeatured": false
@@ -337,7 +337,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "MrFifaSA",
     "category": "challenges",
     "titleAr": "بدون كلام نسخة أعضاء باور #2",
-    "titleEn": "بدون كلام نسخة أعضاء باور #2",
+    "titleEn": "No Talking Challenge — POWR Members Edition #2",
     "thumbnail": "https://i.ytimg.com/vi/gO9PWuEA-jI/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/gO9PWuEA-jI/hqdefault.jpg",
     "isFeatured": false
@@ -353,7 +353,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "MrFifaSA",
     "category": "challenges",
     "titleAr": "سوالف مع راكان الشايع (أفضل أعمال السنة)",
-    "titleEn": "سوالف مع راكان الشايع (أفضل أعمال السنة)",
+    "titleEn": "Stories with Rakan Al-Shaya (Best Projects of the Year)",
     "thumbnail": "https://i.ytimg.com/vi/p_3oDx8TBzg/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/p_3oDx8TBzg/hqdefault.jpg",
     "isFeatured": false
@@ -369,7 +369,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "MrFifaSA",
     "category": "challenges",
     "titleAr": "بدون كلام نسخة أعضاء باور #4",
-    "titleEn": "بدون كلام نسخة أعضاء باور #4",
+    "titleEn": "No Talking Challenge — POWR Members Edition #4",
     "thumbnail": "https://i.ytimg.com/vi/xoD0kGfNrBg/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/xoD0kGfNrBg/hqdefault.jpg",
     "isFeatured": false
@@ -385,7 +385,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "MrFifaSA",
     "category": "challenges",
     "titleAr": "شَطْحات: الصندوق مع شونق",
-    "titleEn": "شَطْحات: الصندوق مع شونق",
+    "titleEn": "Shat'hat: The Box Challenge with Shong",
     "thumbnail": "https://i.ytimg.com/vi/wCJslSesvdc/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/wCJslSesvdc/hqdefault.jpg",
     "isFeatured": false
@@ -401,7 +401,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "anas action - أنس آكشن",
     "category": "storytelling",
     "titleAr": "اكبر جيوش رسول الله !! | غزوة تبوك وكأنك معهم | أنس آكشن",
-    "titleEn": "اكبر جيوش رسول الله !! | غزوة تبوك وكأنك معهم | أنس آكشن",
+    "titleEn": "The Battle of Tabuk — Experience History Like Never Before | Anas Action",
     "thumbnail": "https://i.ytimg.com/vi/kKc7fhfMqoQ/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/kKc7fhfMqoQ/hqdefault.jpg",
     "isFeatured": false
@@ -417,7 +417,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "anas action - أنس آكشن",
     "category": "storytelling",
     "titleAr": "احداث يوم البعث ! | رحلة الخلود ٢ | أنس آكشن",
-    "titleEn": "احداث يوم البعث ! | رحلة الخلود ٢ | أنس آكشن",
+    "titleEn": "Journey to Eternity Ep. 2 — Events of the Resurrection | Anas Action",
     "thumbnail": "https://i.ytimg.com/vi/djabCVqb1ug/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/djabCVqb1ug/hqdefault.jpg",
     "isFeatured": false
@@ -433,7 +433,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "anas action - أنس آكشن",
     "category": "storytelling",
     "titleAr": "البحث عن مكان جزيرة المسيح الدجال | #صفحة_مفقودة | أنس آكشن",
-    "titleEn": "البحث عن مكان جزيرة المسيح الدجال | #صفحة_مفقودة | أنس آكشن",
+    "titleEn": "Searching for the Hidden Island Mystery | Lost Page | Anas Action",
     "thumbnail": "https://i.ytimg.com/vi/ODp_Srf9TiM/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/ODp_Srf9TiM/hqdefault.jpg",
     "isFeatured": false
@@ -449,7 +449,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "anas action - أنس آكشن",
     "category": "storytelling",
     "titleAr": "احداث نهاية الزمان | #رحلة الخلود (الحلقة 1) | أنس آكشن",
-    "titleEn": "احداث نهاية الزمان | #رحلة الخلود (الحلقة 1) | أنس آكشن",
+    "titleEn": "End of Times Chronicles | Journey to Eternity (Ep. 1) | Anas Action",
     "thumbnail": "https://i.ytimg.com/vi/aSmzRxLSuks/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/aSmzRxLSuks/hqdefault.jpg",
     "isFeatured": false
@@ -465,7 +465,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "anas action - أنس آكشن",
     "category": "storytelling",
     "titleAr": "حقيقة عيد راس السنة | أنس آكشن",
-    "titleEn": "حقيقة عيد راس السنة | أنس آكشن",
+    "titleEn": "The Untold Truth Behind New Year's Eve | Anas Action",
     "thumbnail": "https://i.ytimg.com/vi/UJNsGS2EIyU/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/UJNsGS2EIyU/hqdefault.jpg",
     "isFeatured": false
@@ -481,7 +481,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "anas action - أنس آكشن",
     "category": "storytelling",
     "titleAr": "ولد في الكهف وعاش فيه !! | ( الجزء الاول ) | أنس آكشن",
-    "titleEn": "ولد في الكهف وعاش فيه !! | ( الجزء الاول ) | أنس آكشن",
+    "titleEn": "Born & Raised Inside a Cave! (Part 1 Documentary) | Anas Action",
     "thumbnail": "https://i.ytimg.com/vi/GL0VPCh9T1s/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/GL0VPCh9T1s/hqdefault.jpg",
     "isFeatured": false
@@ -497,7 +497,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "THE HORROR - مهند السيوف",
     "category": "storytelling",
     "titleAr": "توقعات مسلسل سيمبسون لسنة 2024 !! (نهاية العالم⚠️)",
-    "titleEn": "توقعات مسلسل سيمبسون لسنة 2024 !! (نهاية العالم⚠️)",
+    "titleEn": "The Simpsons Predictions Documentary — Fact vs. Mystery ⚠️",
     "thumbnail": "https://i.ytimg.com/vi/q61UCUJXPdY/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/q61UCUJXPdY/hqdefault.jpg",
     "isFeatured": false
@@ -513,7 +513,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "عمر عبدالرحمن | Omar Abdulrahman",
     "category": "storytelling",
     "titleAr": "قصص عمر | أطول نومة في التاريخ !!",
-    "titleEn": "قصص عمر | أطول نومة في التاريخ !!",
+    "titleEn": "Omar Stories | The Longest Sleep in History!!",
     "thumbnail": "https://i.ytimg.com/vi/qKmXKmf9_vM/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/qKmXKmf9_vM/hqdefault.jpg",
     "isFeatured": false
@@ -529,7 +529,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "Abdullah Al-Alawi",
     "category": "storytelling",
     "titleAr": "أسرع طرق النوم - دون معاناة",
-    "titleEn": "أسرع طرق النوم - دون معاناة",
+    "titleEn": "The Fastest Ways to Fall Asleep — Without Suffering",
     "thumbnail": "https://i.ytimg.com/vi/Vbycukd983o/sddefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/Vbycukd983o/hqdefault.jpg",
     "isFeatured": false
@@ -545,7 +545,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "DZZ",
     "category": "storytelling",
     "titleAr": "ماذا حصل داخل قصور السلاطين العمانيين في زنجبار الذي تسبب في مقتل العرب والمسلمين !!",
-    "titleEn": "ماذا حصل داخل قصور السلاطين العمانيين في زنجبار الذي تسبب في مقتل العرب والمسلمين !!",
+    "titleEn": "What Happened Inside the Omani Sultans' Palaces in Zanzibar?!",
     "thumbnail": "https://i.ytimg.com/vi/gi9bA8MpmZ0/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/gi9bA8MpmZ0/hqdefault.jpg",
     "isFeatured": false
@@ -561,7 +561,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "DZZ",
     "category": "storytelling",
     "titleAr": "موقع wayfire المتهم ببيع البشر عبر محرك بحث روسي وما علاقته بالملياردير نيراج شاه !!",
-    "titleEn": "موقع wayfire المتهم ببيع البشر عبر محرك بحث روسي وما علاقته بالملياردير نيراج شاه !!",
+    "titleEn": "The Wayfair Dark Web Conspiracy & Russian Search Engine Mystery!!",
     "thumbnail": "https://i.ytimg.com/vi/2grxNL_4Q5g/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/2grxNL_4Q5g/hqdefault.jpg",
     "isFeatured": false
@@ -577,7 +577,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "DZZ",
     "category": "storytelling",
     "titleAr": "الواح الشيطان الغامضه في جورجيا وعلاقة الماسونية بتدميرها !!",
-    "titleEn": "الواح الشيطان الغامضه في جورجيا وعلاقة الماسونية بتدميرها !!",
+    "titleEn": "The Mysterious Georgia Guidestones & Their Destruction!!",
     "thumbnail": "https://i.ytimg.com/vi/YX5MVfAUeGU/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/YX5MVfAUeGU/hqdefault.jpg",
     "isFeatured": false
@@ -593,7 +593,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "AboFlah Gaming",
     "category": "gaming",
     "titleAr": "اذا طحت راح تتكهرب⚡️!!جهاز الصاعقة🔥 | Only Up 4",
-    "titleEn": "اذا طحت راح تتكهرب⚡️!!جهاز الصاعقة🔥 | Only Up 4",
+    "titleEn": "If You Fall, You Get Shocked ⚡️ Shock Collar Challenge | Only Up 4",
     "thumbnail": "https://i.ytimg.com/vi/MGap7tvFPAU/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/MGap7tvFPAU/hqdefault.jpg",
     "isFeatured": false
@@ -609,7 +609,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "AboFlah Gaming",
     "category": "gaming",
     "titleAr": "اذا دخلت المصنع هذا ما راح تطلع حي #النهاية 🏃🏾‍♂️؟؟ | Poppy Playtime 3",
-    "titleEn": "اذا دخلت المصنع هذا ما راح تطلع حي #النهاية 🏃🏾‍♂️؟؟ | Poppy Playtime 3",
+    "titleEn": "Enter This Factory and You Won't Survive #Finale 🏃🏾‍♂️ | Poppy Playtime 3",
     "thumbnail": "https://i.ytimg.com/vi/oT-lITrLA2U/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/oT-lITrLA2U/hqdefault.jpg",
     "isFeatured": false
@@ -625,7 +625,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "B7",
     "category": "gaming",
     "titleAr": "وش يصير إذا خوافين لعبوا رعب 🤣🔥",
-    "titleEn": "وش يصير إذا خوافين لعبوا رعب 🤣🔥",
+    "titleEn": "What Happens When Scared Friends Play Horror Games 🤣🔥",
     "thumbnail": "https://i.ytimg.com/vi/4FqfkDbOCWk/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/4FqfkDbOCWk/hqdefault.jpg",
     "isFeatured": false
@@ -641,7 +641,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "B7 Extra",
     "category": "gaming",
     "titleAr": "تخيل تذبح في امونق اس بدون ما احد يشوفك 🤐! ( مود الاختفاء الاسطوري🤯🔥 ! )",
-    "titleEn": "تخيل تذبح في امونق اس بدون ما احد يشوفك 🤐! ( مود الاختفاء الاسطوري🤯🔥 ! )",
+    "titleEn": "Imagine Eliminating Players Invisibly in Among Us! 🤐🤯🔥",
     "thumbnail": "https://i.ytimg.com/vi/8zkZmr1O01k/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/8zkZmr1O01k/hqdefault.jpg",
     "isFeatured": false
@@ -657,7 +657,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "B7 Extra",
     "category": "gaming",
     "titleAr": "ردة فعلي على مقاطع باور في التيك توك ( ريان في جزيرة شونق 🤣💔! )",
-    "titleEn": "ردة فعلي على مقاطع باور في التيك توك ( ريان في جزيرة شونق 🤣💔! )",
+    "titleEn": "Reacting to POWR TikTok Clips (Rayan on Shong's Island 🤣💔)",
     "thumbnail": "https://i.ytimg.com/vi/WA06A7BRfVk/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/WA06A7BRfVk/hqdefault.jpg",
     "isFeatured": false
@@ -673,7 +673,7 @@ window.AYOUB_PROJECTS = [
     "channelName": "B7 Extra",
     "category": "gaming",
     "titleAr": "ايش صار معي في جزيرة شونق ؟💔😓",
-    "titleEn": "ايش صار معي في جزيرة شونق ؟💔😓",
+    "titleEn": "What Happened to Me on Shong's Island?! 💔😓",
     "thumbnail": "https://i.ytimg.com/vi/LSkD-PJcxPs/maxresdefault.jpg",
     "thumbnailHq": "https://i.ytimg.com/vi/LSkD-PJcxPs/hqdefault.jpg",
     "isFeatured": false

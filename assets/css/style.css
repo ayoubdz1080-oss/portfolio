@@ -4,7 +4,7 @@
    Arabic (RTL) & English (LTR) Support
 ==================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
   /* ====================================================================
@@ -57,11 +57,11 @@
   --button-gradient:     linear-gradient(135deg, #C99532 0%, #B88528 100%);
   --button-hover:        linear-gradient(135deg, #D9A443 0%, #C99532 100%);
 
-  /* Typography System (Alexandria & Montserrat) */
+  /* Typography System (Alexandria for Arabic, Outfit + Plus Jakarta Sans for English) */
   --font-ar: 'Alexandria', sans-serif;
-  --font-en: 'Montserrat', sans-serif;
+  --font-en: 'Plus Jakarta Sans', sans-serif;
   --font-heading: 'Alexandria', sans-serif;
-  --font-heading-en: 'Montserrat', sans-serif;
+  --font-heading-en: 'Outfit', 'Plus Jakarta Sans', sans-serif;
   
   /* Layout & Animation */
   --header-height: 4.8rem;
@@ -453,20 +453,20 @@ html[dir="rtl"] .nav__logo-status-dot {
 }
 
 .nav__logo-name {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Outfit', sans-serif;
   font-size: 1.18rem;
-  font-weight: 600;
+  font-weight: 800;
   color: var(--text-main);
-  letter-spacing: 1.5px;
+  letter-spacing: 1.8px;
   line-height: 1;
 }
 
 .nav__logo-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 0.72rem;
-  font-weight: 500;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
   color: var(--highlight-blue);
-  letter-spacing: 3.5px;
+  letter-spacing: 3.2px;
   text-transform: uppercase;
   margin-top: 3px;
   line-height: 1;
@@ -540,7 +540,7 @@ html[dir="rtl"] .nav__link::after {
   background: rgba(41, 37, 30, 0.8);
   border: 1px solid var(--border-glow);
   color: var(--text-main);
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-base);
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
@@ -683,7 +683,7 @@ html[dir="rtl"] .nav__link::after {
 
 .hero__title-highlight {
   color: var(--highlight-blue);
-  background: linear-gradient(135deg, #F5F7FC 0%, #C99532 50%, #29251E 100%);
+  background: linear-gradient(135deg, #F5F7FC 0%, #F0C975 45%, #C99532 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -4588,4 +4588,68 @@ h1, h2, h3, h4, p, span, a, button {
   .metric__text {
     font-size: 0.72rem;
   }
+}
+
+/* ====================================================================
+   ENGLISH (LTR) TYPOGRAPHY & DIRECTION POLISH
+==================================================================== */
+html[dir="ltr"] body {
+  font-family: var(--font-en);
+  line-height: 1.65;
+  letter-spacing: -0.005em;
+}
+
+html[dir="ltr"] h1,
+html[dir="ltr"] h2,
+html[dir="ltr"] h3,
+html[dir="ltr"] h4,
+html[dir="ltr"] .hero__title,
+html[dir="ltr"] .section__title {
+  font-family: var(--font-heading-en);
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+}
+
+html[dir="ltr"] .nav__list {
+  gap: 0.95rem;
+}
+
+html[dir="ltr"] .nav__link {
+  font-size: 0.83rem;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 1280px) {
+  html[dir="ltr"] .nav {
+    gap: 0.75rem;
+  }
+  html[dir="ltr"] .nav__list {
+    gap: 0.65rem;
+  }
+  html[dir="ltr"] .nav__link {
+    font-size: 0.76rem;
+  }
+  html[dir="ltr"] .nav__actions {
+    gap: 0.5rem;
+  }
+  html[dir="ltr"] .lang-switch {
+    padding: 0.38rem 0.72rem;
+    font-size: 0.78rem;
+  }
+  html[dir="ltr"] .nav__header-wa-btn {
+    padding: 0.42rem 0.85rem !important;
+    font-size: 0.78rem !important;
+    white-space: nowrap;
+  }
+}
+
+html[dir="ltr"] .btn,
+html[dir="ltr"] .filter-btn,
+html[dir="ltr"] .section__badge,
+html[dir="ltr"] .nav__link {
+  letter-spacing: 0.01em;
+}
+
+html[dir="ltr"] .video-modal__footer-actions .ri-arrow-left-line {
+  transform: scaleX(-1);
 }
