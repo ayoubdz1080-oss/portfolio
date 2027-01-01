@@ -15,7 +15,21 @@
   }
 
   // --- STATE ---
-  let currentLang = localStorage.getItem('ayoub_lang') || 'ar'; // Default Arabic
+  const ARAB_COUNTRIES = new Set(['DZ', 'MA', 'TN', 'LY', 'MR', 'EG', 'SD', 'SO', 'DJ', 'KM', 'SA', 'AE', 'QA', 'KW', 'BH', 'OM', 'YE', 'IQ', 'SY', 'LB', 'JO', 'PS']);
+
+  function getExplicitUrlLang() {
+    try {
+      const params = new URLSearchParams(window.location.search || '');
+      const q = (params.get('lang') || '').toLowerCase();
+      if (q === 'en' || q === 'ar') return q;
+      const h = (window.location.hash || '').toLowerCase();
+      if (h === '#en' || h === '#english') return 'en';
+      if (h === '#ar' || h === '#arabic') return 'ar';
+    } catch (_) {}
+    return null;
+  }
+
+  let currentLang = getExplicitUrlLang() || localStorage.getItem('ayoub_lang') || window.__AYOUB_INIT_LANG || 'ar';
   let currentFilter = 'all';
   const ITEMS_PER_PAGE = 6;
   let visibleCount = ITEMS_PER_PAGE;
@@ -426,6 +440,9 @@
         });
     }
 
+    // Auto-detect visitor IP country if no explicit URL/manual language was chosen
+    detectVisitorGeoLang();
+
     // Initial fetch
     refreshLiveData(true);
 
@@ -620,12 +637,54 @@
     }
   }
 
-  // --- LANGUAGE SWITCHER ---
+  // --- LANGUAGE SWITCHER & GEO-IP AUTO DETECTION ---
   window.toggleLanguage = function () {
     currentLang = currentLang === 'ar' ? 'en' : 'ar';
     localStorage.setItem('ayoub_lang', currentLang);
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.has('lang')) {
+        url.searchParams.set('lang', currentLang);
+        window.history.replaceState({}, '', url.toString());
+      }
+    } catch (_) {}
     applyLanguage(currentLang);
   };
+
+  function detectVisitorGeoLang() {
+    if (getExplicitUrlLang() || localStorage.getItem('ayoub_lang')) return;
+    try {
+      const cachedCountry = sessionStorage.getItem('ayoub_geo_country');
+      if (cachedCountry) {
+        const geoLang = ARAB_COUNTRIES.has(cachedCountry.toUpperCase()) ? 'ar' : 'en';
+        if (geoLang !== currentLang) {
+          currentLang = geoLang;
+          applyLanguage(currentLang);
+        }
+        return;
+      }
+    } catch (_) {}
+
+    const checkCountryCode = (code) => {
+      if (!code || typeof code !== 'string') return;
+      const cc = code.trim().toUpperCase();
+      if (!/^[A-Z]{2}$/.test(cc)) return;
+      try { sessionStorage.setItem('ayoub_geo_country', cc); } catch (_) {}
+      if (getExplicitUrlLang() || localStorage.getItem('ayoub_lang')) return;
+      const geoLang = ARAB_COUNTRIES.has(cc) ? 'ar' : 'en';
+      if (geoLang !== currentLang) {
+        currentLang = geoLang;
+        applyLanguage(currentLang);
+      }
+    };
+
+    fetch('https://api.country.is/', { cache: 'no-store' })
+      .then(r => (r.ok ? r.json() : null))
+      .then(data => {
+        if (data && data.country) checkCountryCode(data.country);
+      })
+      .catch(() => {});
+  }
 
   function applyLanguage(lang) {
     syncProfileToI18N();

@@ -36,7 +36,47 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=15.0">
+  <link rel="stylesheet" href="assets/css/style.css?v=16.0">
+
+  <!-- Instant Zero-Flash Language Detection (URL ?lang=en / Saved Preference / Visitor Browser & Region) -->
+  <script>
+    (function() {
+      try {
+        var params = new URLSearchParams(window.location.search || '');
+        var urlLang = (params.get('lang') || '').toLowerCase();
+        var hashLang = (window.location.hash || '').toLowerCase();
+        var saved = localStorage.getItem('ayoub_lang');
+        var lang = null;
+
+        if (urlLang === 'en' || urlLang === 'ar') {
+          lang = urlLang;
+        } else if (hashLang === '#en' || hashLang === '#english') {
+          lang = 'en';
+        } else if (hashLang === '#ar' || hashLang === '#arabic') {
+          lang = 'ar';
+        } else if (saved === 'en' || saved === 'ar') {
+          lang = saved;
+        } else {
+          var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || navigator.userLanguage || ''];
+          var hasArabicLang = langs.some(function(l) { return /^ar\b/i.test(String(l || '')); });
+          var tz = '';
+          try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (_) {}
+          var arabTz = /Algiers|Casablanca|Tunis|Tripoli|Cairo|Riyadh|Dubai|Qatar|Kuwait|Bahrain|Muscat|Baghdad|Damascus|Beirut|Amman|Khartoum|Aden|Mogadishu|Nouakchott|Djibouti|Comoro|El_Aaiun|Hebron|Gaza/i.test(tz);
+          if (hasArabicLang) {
+            lang = 'ar';
+          } else if (tz && !arabTz) {
+            lang = 'en';
+          } else {
+            lang = (navigator.language && !/^ar\b/i.test(navigator.language) && !tz) ? 'en' : 'ar';
+          }
+        }
+
+        window.__AYOUB_INIT_LANG = lang;
+        document.documentElement.lang = lang;
+        document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+      } catch (_) {}
+    })();
+  </script>
 
   <!-- JSON-LD Structured Data for SEO -->
   <script type="application/ld+json">
@@ -918,9 +958,9 @@
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/config.js?v=12.0"></script>
-  <script src="assets/js/projects.js?v=12.0"></script>
-  <script src="assets/js/data.js?v=12.0"></script>
-  <script src="assets/js/main.js?v=15.0"></script></script>
+  <script src="assets/js/config.js?v=16.0"></script>
+  <script src="assets/js/projects.js?v=16.0"></script>
+  <script src="assets/js/data.js?v=16.0"></script>
+  <script src="assets/js/main.js?v=16.0"></script></script>
 </body>
 </html>
